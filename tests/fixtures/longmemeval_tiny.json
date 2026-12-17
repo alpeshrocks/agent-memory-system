@@ -1,0 +1,74 @@
+[
+  {
+    "question_id": "syn_0001",
+    "question_type": "knowledge-update",
+    "question": "Which city does the user live in now?",
+    "answer": "Tallinn",
+    "question_date": "2023/06/01 (Thu) 10:00",
+    "haystack_session_ids": ["sess_b", "sess_a", "sess_c"],
+    "haystack_dates": ["2023/05/20 (Sat) 02:21", "2023/05/02 (Tue) 18:40", "2023/05/25 (Thu) 09:15"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "Quick update: I moved to Tallinn last week.", "has_answer": true},
+        {"role": "assistant", "content": "Congratulations on the move."}
+      ],
+      [
+        {"role": "user", "content": "I live in Riga and I'm vegetarian."},
+        {"role": "assistant", "content": "Thanks for telling me."}
+      ],
+      [
+        {"role": "user", "content": "What is a good way to learn sourdough baking?"},
+        {"role": "assistant", "content": "Start with a small starter and bake weekly."}
+      ]
+    ],
+    "answer_session_ids": ["sess_b"]
+  },
+  {
+    "question_id": "syn_0002",
+    "question_type": "single-session-preference",
+    "question": "In which unit should distances be given to this user?",
+    "answer": "kilometres",
+    "question_date": "2023/06/01 (Thu) 10:00",
+    "haystack_session_ids": ["sess_d"],
+    "haystack_dates": ["2023/05/10 (Wed) 12:00"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "Please always give distances in kilometres.", "has_answer": true},
+        {"role": "assistant", "content": "Kilometres it is."}
+      ]
+    ],
+    "answer_session_ids": ["sess_d"]
+  },
+  {
+    "question_id": "syn_0003_abs",
+    "question_type": "single-session-user",
+    "question": "What is the name of the user's cat?",
+    "answer": "The user never mentioned a cat.",
+    "question_date": "2023/06/01 (Thu) 10:00",
+    "haystack_session_ids": ["sess_e"],
+    "haystack_dates": ["2023/05/11 (Thu) 08:00"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "My dog is called Biscuit."},
+        {"role": "assistant", "content": "A fine name."}
+      ]
+    ],
+    "answer_session_ids": []
+  },
+  {
+    "question_id": "syn_0004",
+    "question_type": "temporal-reasoning",
+    "question": "How many days passed between the two races?",
+    "answer": 21,
+    "question_date": "2023/06/01 (Thu) 10:00",
+    "haystack_session_ids": ["sess_f"],
+    "haystack_dates": ["2023/05/12 (Fri) 08:00"],
+    "haystack_sessions": [
+      [
+        {"role": "user", "content": "Last week I ran the harbour ten kilometre race."},
+        {"role": "assistant", "content": "Well done."}
+      ]
+    ],
+    "answer_session_ids": ["sess_f"]
+  }
+]
