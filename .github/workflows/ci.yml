@@ -1,0 +1,41 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      OMP_NUM_THREADS: "2"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      # The `evals` extra points at a sibling checkout that is not present here;
+      # the tests that need it are marked `integration` and skip.
+      - name: Install
+        run: uv sync --frozen --extra embeddings --extra llm --extra mcp
+      - name: Ruff
+        run: |
+          uv run --no-sync ruff check .
+          uv run --no-sync ruff format --check .
+      - name: Mypy
+        run: uv run --no-sync mypy
+      - name: Pytest
+        run: uv run --no-sync pytest -m "not network"
+      - name: Offline evaluation smoke run
+        run: |
+          uv run --no-sync agentmem eval run --quick --no-fastembed --out "$RUNNER_TEMP/results" >> "$GITHUB_STEP_SUMMARY"
+          uv run --no-sync agentmem demo

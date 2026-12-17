@@ -1,0 +1,77 @@
+[project]
+name = "agent-memory-system"
+version = "0.1.0"
+description = "Long-term memory for agents with explicit write, recall and forget policies over interchangeable back ends."
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Alpesh Shinde" }]
+dependencies = [
+    "numpy>=2.0",
+    "pydantic>=2.9",
+    "pyyaml>=6.0",
+]
+
+[project.optional-dependencies]
+embeddings = ["fastembed>=0.10"]
+llm = ["anthropic>=1.0"]
+mcp = ["mcp>=2.3"]
+# The sibling evaluation harness, for evals/suites. Needs ../agent-eval-harness checked out.
+evals = ["agent-eval-harness"]
+
+[tool.uv.sources]
+agent-eval-harness = { path = "../agent-eval-harness", editable = true }
+
+[project.scripts]
+agentmem = "agent_memory.cli:main"
+
+[dependency-groups]
+dev = [
+    "hypothesis>=6.100",
+    "mypy>=1.13",
+    "pytest>=8.3",
+    "ruff>=0.8",
+    "types-pyyaml>=6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/agent_memory"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "C4", "PT", "RUF", "N", "T20", "PL"]
+ignore = ["E501", "PLR2004", "PLR0913", "PLR0917", "PLR0911"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/agent_memory/cli.py" = ["T20"]
+"src/agent_memory/commands.py" = ["T20", "ARG001"]
+"src/agent_memory/demo.py" = ["T20"]
+"tests/*" = ["PLR0915"]
+
+[tool.mypy]
+python_version = "3.12"
+strict = true
+files = ["src"]
+plugins = ["pydantic.mypy"]
+
+[[tool.mypy.overrides]]
+# Optional sibling dependency: type checking must also pass where it is not installed.
+module = ["agent_evals", "agent_evals.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+markers = [
+    "network: needs network access or a downloaded model",
+    "integration: needs the sibling evaluation harness",
+    "docker: needs a running Docker daemon",
+]

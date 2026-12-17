@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+*.egg-info/
+
+# Tool caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.hypothesis/
+
+# Local state: memory stores, downloaded embedding model, harness run directories
+.agentmem/
+.cache/
+runs/
+
+# Secrets
+.env
+
+# Editors and operating system
+.DS_Store
+.idea/
+.vscode/
