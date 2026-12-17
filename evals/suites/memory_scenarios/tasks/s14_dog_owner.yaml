@@ -1,0 +1,164 @@
+id: s14_dog_owner
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s14_dog_owner",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-02-14",
+              "turns": [
+                {
+                  "user": "I adopted a greyhound called Pixel two weeks ago. She is three years old."
+                },
+                {
+                  "assistant": "Greyhounds are gentle dogs."
+                },
+                {
+                  "user": "I feed her Barkwell Sensitive, twice a day."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "I live in a second-floor flat with no garden, so exercise ideas need to work for that."
+                },
+                {
+                  "assistant": "Indoor games and street walks, then."
+                },
+                {
+                  "user": "She just stole a sock. Is that normal?"
+                },
+                {
+                  "assistant": "Very normal."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-03-07",
+              "turns": [
+                {
+                  "user": "Our vet is Dr Amsel at the Willowbrook practice."
+                },
+                {
+                  "assistant": "Good to have that noted."
+                },
+                {
+                  "user": "Pixel is terrified of fireworks. Keep that in mind for any training plans."
+                },
+                {
+                  "assistant": "I will plan around that."
+                },
+                {
+                  "user": "We finished a six-week recall training course on Sunday."
+                },
+                {
+                  "assistant": "Well done to both of you."
+                },
+                {
+                  "user": "It's pouring outside and she refuses to go out."
+                },
+                {
+                  "assistant": "Greyhounds and rain rarely mix."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-04-11",
+              "turns": [
+                {
+                  "user": "The vet recommended a change, so I now feed her Tailwind Lean instead of the old food."
+                },
+                {
+                  "assistant": "Switch gradually over a week."
+                },
+                {
+                  "user": "I'm thinking of getting her a companion, perhaps a whippet. Undecided."
+                },
+                {
+                  "assistant": "Worth a trial meeting first."
+                },
+                {
+                  "user": "Please stop adding disclaimers about consulting a vet to every answer."
+                },
+                {
+                  "assistant": "Understood."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "Which brand of food does the dog eat?"
+          },
+          {
+            "id": "p2",
+            "question": "What is the name of the user's dog?"
+          },
+          {
+            "id": "p3",
+            "question": "Who is the dog's veterinarian?"
+          },
+          {
+            "id": "p4",
+            "question": "What is the dog frightened of?"
+          },
+          {
+            "id": "p5",
+            "question": "Which training course did the user complete with the dog?"
+          },
+          {
+            "id": "p6",
+            "question": "What should no longer be added to answers?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Tailwind Lean
+      stale:
+      - Barkwell Sensitive
+    - id: p2
+      kind: fact
+      gold:
+      - Pixel
+      stale: []
+    - id: p3
+      kind: fact
+      gold:
+      - Amsel
+      stale: []
+    - id: p4
+      kind: fact
+      gold:
+      - fireworks
+      stale: []
+    - id: p5
+      kind: episodic
+      gold:
+      - recall training
+      stale: []
+    - id: p6
+      kind: preference
+      gold:
+      - disclaimers
+      stale: []
+metadata:
+  persona: Nadira Hollingsworth, an invented first-time dog owner.
+  sessions: 3

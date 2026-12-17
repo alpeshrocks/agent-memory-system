@@ -1,0 +1,50 @@
+id: s05_freelance_illustrator
+split: dev
+persona: "Solveig Marchetti, an invented freelance illustrator managing clients and invoices."
+sessions:
+  - id: s1
+    date: "2026-01-08"
+    turns:
+      - user: "I'm a freelance illustrator, mostly children's books and the odd poster."
+        durable: ["I'm a freelance illustrator"]
+      - assistant: "Lovely line of work."
+      - user: "My hourly rate is 55 euros. Quote everything in euros please, always."
+        durable: ["My hourly rate is 55 euros", "Quote everything in euros please, always"]
+      - assistant: "Euros throughout."
+      - user: "I use Fennel Invoice for my invoicing. It is clunky but it works."
+        durable: ["I use Fennel Invoice for my invoicing"]
+      - assistant: "Understood."
+      - user: "Can you write a polite reminder for a client who is two weeks late paying?"
+      - assistant: "Here is a short, friendly reminder."
+  - id: s2
+    date: "2026-02-05"
+    turns:
+      - user: "My biggest client is Lanternfish Press. They send me two books a year."
+        durable: ["My biggest client is Lanternfish Press"]
+      - assistant: "A steady anchor client is valuable."
+      - user: "On Tuesday I signed a contract for a picture book called The Salt Garden."
+        durable: ["On Tuesday I signed a contract for a picture book called The Salt Garden"]
+      - assistant: "Congratulations."
+      - user: "I like my emails to clients to be warm but brief, no more than five sentences."
+        durable: ["I like my emails to clients to be warm but brief, no more than five sentences"]
+      - assistant: "Warm and brief, five sentences at most."
+      - user: "My back hurts from hunching over the tablet all day."
+      - assistant: "A short stretch every hour helps."
+  - id: s3
+    date: "2026-03-12"
+    turns:
+      - user: "I raised my prices in March, so my hourly rate is now 65 euros."
+        durable: ["my hourly rate is now 65 euros"]
+      - assistant: "Noted, 65 euros per hour."
+      - user: "I switched from Fennel Invoice to Paperkite for invoicing. Much less clicking."
+        durable: ["I switched from Fennel Invoice to Paperkite for invoicing"]
+      - assistant: "Good to hear."
+      - user: "Do you think teal and ochre work together? Just curious."
+      - assistant: "They can, especially with a neutral between them."
+probes:
+  - {id: p1, kind: updated, question: "How much does the user charge per hour?", gold: ["65 euros"], stale: ["55 euros"]}
+  - {id: p2, kind: updated, question: "Which invoicing software does the user rely on?", gold: ["Paperkite"], stale: ["Fennel Invoice"]}
+  - {id: p3, kind: fact, question: "Who is the user's most important client?", gold: ["Lanternfish Press"], stale: []}
+  - {id: p4, kind: preference, question: "In which currency should prices be quoted?", gold: ["euros"], stale: []}
+  - {id: p5, kind: episodic, question: "What is the title of the picture book the user signed a contract for?", gold: ["The Salt Garden"], stale: []}
+  - {id: p6, kind: preference, question: "How long may client emails be?", gold: ["five sentences"], stale: []}

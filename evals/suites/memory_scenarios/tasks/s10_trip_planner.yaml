@@ -1,0 +1,165 @@
+id: s10_trip_planner
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s10_trip_planner",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-02-01",
+              "turns": [
+                {
+                  "user": "I'm planning a two-week trip to Japan with my brother Aleksander."
+                },
+                {
+                  "assistant": "A great destination. When are you going?"
+                },
+                {
+                  "user": "We fly out on 4 April. I always want an aisle seat, I can't sit by the window."
+                },
+                {
+                  "assistant": "Aisle seats, noted."
+                },
+                {
+                  "user": "My passport number is X1234567, can you keep that handy?"
+                },
+                {
+                  "assistant": "I will not store identity document numbers."
+                },
+                {
+                  "user": "Our budget is 4000 euros for the two of us, flights excluded."
+                },
+                {
+                  "assistant": "That is workable for two weeks."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-22",
+              "turns": [
+                {
+                  "user": "I don't eat shellfish, so please check restaurant suggestions for that."
+                },
+                {
+                  "assistant": "I will flag shellfish."
+                },
+                {
+                  "user": "I booked a ryokan in Hakone for three nights yesterday."
+                },
+                {
+                  "assistant": "A good choice for hot springs."
+                },
+                {
+                  "user": "Give me itineraries as a table with one row per day, every time."
+                },
+                {
+                  "assistant": "One row per day."
+                },
+                {
+                  "user": "The airline's website is so slow today."
+                },
+                {
+                  "assistant": "Evenings are often quicker."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-15",
+              "turns": [
+                {
+                  "user": "The airline rescheduled us, so we now fly out on 6 April instead."
+                },
+                {
+                  "assistant": "Two days later, noted."
+                },
+                {
+                  "user": "Aleksander can't come any more, so my friend Mirela is joining me."
+                },
+                {
+                  "assistant": "I will plan for you and Mirela."
+                },
+                {
+                  "user": "Maybe we should add Kanazawa, I'm not sure."
+                },
+                {
+                  "assistant": "It fits well if you drop a day elsewhere."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "On what date does the user depart for Japan?"
+          },
+          {
+            "id": "p2",
+            "question": "Who is travelling with the user?"
+          },
+          {
+            "id": "p3",
+            "question": "Which seat does the user want on flights?"
+          },
+          {
+            "id": "p4",
+            "question": "What food must restaurant suggestions avoid?"
+          },
+          {
+            "id": "p5",
+            "question": "Where did the user book a ryokan?"
+          },
+          {
+            "id": "p6",
+            "question": "How much money is set aside for the trip?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - 6 April
+      stale:
+      - 4 April
+    - id: p2
+      kind: updated
+      gold:
+      - Mirela
+      stale:
+      - Aleksander
+    - id: p3
+      kind: preference
+      gold:
+      - aisle seat
+      stale: []
+    - id: p4
+      kind: fact
+      gold:
+      - shellfish
+      stale: []
+    - id: p5
+      kind: episodic
+      gold:
+      - Hakone
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - 4000 euros
+      stale: []
+metadata:
+  persona: Zofia Ellingboe, an invented traveller planning a trip to Japan.
+  sessions: 3

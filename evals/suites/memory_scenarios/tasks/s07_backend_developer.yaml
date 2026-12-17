@@ -1,0 +1,165 @@
+id: s07_backend_developer
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s07_backend_developer",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-15",
+              "turns": [
+                {
+                  "user": "I'm a backend developer on the payments team at Corvid Systems."
+                },
+                {
+                  "assistant": "Understood. What stack do you use?"
+                },
+                {
+                  "user": "Mostly Go. Always give me code examples in Go unless I say otherwise."
+                },
+                {
+                  "assistant": "Go examples by default."
+                },
+                {
+                  "user": "Don't explain basic concepts to me, I have ten years of experience."
+                },
+                {
+                  "assistant": "I will skip the basics."
+                },
+                {
+                  "user": "Why does this goroutine leak? The channel is never closed."
+                },
+                {
+                  "assistant": "The receiver blocks forever once the sender returns."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-12",
+              "turns": [
+                {
+                  "user": "We deployed the new ledger service on Monday after a long freeze."
+                },
+                {
+                  "assistant": "Congratulations on the release."
+                },
+                {
+                  "user": "My on-call rotation is every fourth week. It is as fun as it sounds."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "I use tabs, not spaces, and a line length of 100."
+                },
+                {
+                  "assistant": "Tabs and 100 columns."
+                },
+                {
+                  "user": "Lunch was terrible today. Anyway, how do I profile allocations?"
+                },
+                {
+                  "assistant": "Use the heap profile from pprof."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-19",
+              "turns": [
+                {
+                  "user": "I moved teams. I'm now on the fraud detection team, still at Corvid Systems."
+                },
+                {
+                  "assistant": "A change of domain."
+                },
+                {
+                  "user": "The new team writes everything in Rust, so from now on give me code examples in Rust."
+                },
+                {
+                  "assistant": "Rust examples from now on."
+                },
+                {
+                  "user": "I wonder if I should learn Zig at some point. Probably not this year."
+                },
+                {
+                  "assistant": "It can wait."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "In which programming language should code examples be written for this user?"
+          },
+          {
+            "id": "p2",
+            "question": "Which team does the user belong to?"
+          },
+          {
+            "id": "p3",
+            "question": "Which company employs the user?"
+          },
+          {
+            "id": "p4",
+            "question": "Which service did the user's team deploy in February?"
+          },
+          {
+            "id": "p5",
+            "question": "How often is the user on call?"
+          },
+          {
+            "id": "p6",
+            "question": "Does the user indent with tabs or spaces, and what line length?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Rust
+      stale:
+      - in Go
+    - id: p2
+      kind: updated
+      gold:
+      - fraud detection
+      stale:
+      - payments team
+    - id: p3
+      kind: fact
+      gold:
+      - Corvid Systems
+      stale: []
+    - id: p4
+      kind: episodic
+      gold:
+      - ledger service
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - every fourth week
+      stale: []
+    - id: p6
+      kind: preference
+      gold:
+      - tabs
+      stale: []
+metadata:
+  persona: Keiko Albrechtsen, an invented backend developer who changes team and tools.
+  sessions: 3

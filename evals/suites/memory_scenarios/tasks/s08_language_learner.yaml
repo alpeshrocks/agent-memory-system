@@ -1,0 +1,164 @@
+id: s08_language_learner
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s08_language_learner",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-20",
+              "turns": [
+                {
+                  "user": "I'm learning Portuguese because we are moving to Coimbra next year."
+                },
+                {
+                  "assistant": "A good reason to learn."
+                },
+                {
+                  "user": "My tutor is called Beatriz and my lessons are on Tuesday evenings."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "When I make a mistake, correct it and explain the rule in one line."
+                },
+                {
+                  "assistant": "One-line explanations of each correction."
+                },
+                {
+                  "user": "How do you say good morning? I always forget."
+                },
+                {
+                  "assistant": "Bom dia."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-17",
+              "turns": [
+                {
+                  "user": "I passed the A2 exam on Saturday! I was so nervous."
+                },
+                {
+                  "assistant": "Parabens."
+                },
+                {
+                  "user": "I speak English and Yoruba at home, so false friends from French are not my problem."
+                },
+                {
+                  "assistant": "Good to know."
+                },
+                {
+                  "user": "I love fado, so use song lyrics as examples whenever you can."
+                },
+                {
+                  "assistant": "Fado lyrics where they fit."
+                },
+                {
+                  "user": "It's freezing here today. What is the word for scarf?"
+                },
+                {
+                  "assistant": "Cachecol."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-24",
+              "turns": [
+                {
+                  "user": "Beatriz changed her timetable, so my lessons are now on Thursday mornings."
+                },
+                {
+                  "assistant": "Thursday mornings, noted."
+                },
+                {
+                  "user": "From now on, reply in Portuguese first and then give the English underneath."
+                },
+                {
+                  "assistant": "Portuguese first, English below."
+                },
+                {
+                  "user": "My goal is to reach B1 by September."
+                },
+                {
+                  "assistant": "That is achievable with steady practice."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "When does the user have language lessons?"
+          },
+          {
+            "id": "p2",
+            "question": "What is the name of the user's tutor?"
+          },
+          {
+            "id": "p3",
+            "question": "In which language should replies come first?"
+          },
+          {
+            "id": "p4",
+            "question": "Which exam did the user pass?"
+          },
+          {
+            "id": "p5",
+            "question": "What level does the user aim to reach by September?"
+          },
+          {
+            "id": "p6",
+            "question": "Which languages does the user speak at home?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Thursday mornings
+      stale:
+      - Tuesday evenings
+    - id: p2
+      kind: fact
+      gold:
+      - Beatriz
+      stale: []
+    - id: p3
+      kind: preference
+      gold:
+      - Portuguese first
+      stale: []
+    - id: p4
+      kind: episodic
+      gold:
+      - A2 exam
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - B1
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - English and Yoruba
+      stale: []
+metadata:
+  persona: Marguerite Oyelaran, an invented adult learner of Portuguese.
+  sessions: 3

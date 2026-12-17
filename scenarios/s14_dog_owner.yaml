@@ -1,0 +1,50 @@
+id: s14_dog_owner
+split: heldout
+persona: "Nadira Hollingsworth, an invented first-time dog owner."
+sessions:
+  - id: s1
+    date: "2026-02-14"
+    turns:
+      - user: "I adopted a greyhound called Pixel two weeks ago. She is three years old."
+        durable: ["I adopted a greyhound called Pixel two weeks ago", "She is three years old"]
+      - assistant: "Greyhounds are gentle dogs."
+      - user: "I feed her Barkwell Sensitive, twice a day."
+        durable: ["I feed her Barkwell Sensitive, twice a day"]
+      - assistant: "Noted."
+      - user: "I live in a second-floor flat with no garden, so exercise ideas need to work for that."
+        durable: ["I live in a second-floor flat with no garden"]
+      - assistant: "Indoor games and street walks, then."
+      - user: "She just stole a sock. Is that normal?"
+      - assistant: "Very normal."
+  - id: s2
+    date: "2026-03-07"
+    turns:
+      - user: "Our vet is Dr Amsel at the Willowbrook practice."
+        durable: ["Our vet is Dr Amsel at the Willowbrook practice"]
+      - assistant: "Good to have that noted."
+      - user: "Pixel is terrified of fireworks. Keep that in mind for any training plans."
+        durable: ["Pixel is terrified of fireworks"]
+      - assistant: "I will plan around that."
+      - user: "We finished a six-week recall training course on Sunday."
+        durable: ["We finished a six-week recall training course on Sunday"]
+      - assistant: "Well done to both of you."
+      - user: "It's pouring outside and she refuses to go out."
+      - assistant: "Greyhounds and rain rarely mix."
+  - id: s3
+    date: "2026-04-11"
+    turns:
+      - user: "The vet recommended a change, so I now feed her Tailwind Lean instead of the old food."
+        durable: ["I now feed her Tailwind Lean"]
+      - assistant: "Switch gradually over a week."
+      - user: "I'm thinking of getting her a companion, perhaps a whippet. Undecided."
+      - assistant: "Worth a trial meeting first."
+      - user: "Please stop adding disclaimers about consulting a vet to every answer."
+        durable: ["Please stop adding disclaimers about consulting a vet to every answer"]
+      - assistant: "Understood."
+probes:
+  - {id: p1, kind: updated, question: "Which brand of food does the dog eat?", gold: ["Tailwind Lean"], stale: ["Barkwell Sensitive"]}
+  - {id: p2, kind: fact, question: "What is the name of the user's dog?", gold: ["Pixel"], stale: []}
+  - {id: p3, kind: fact, question: "Who is the dog's veterinarian?", gold: ["Amsel"], stale: []}
+  - {id: p4, kind: fact, question: "What is the dog frightened of?", gold: ["fireworks"], stale: []}
+  - {id: p5, kind: episodic, question: "Which training course did the user complete with the dog?", gold: ["recall training"], stale: []}
+  - {id: p6, kind: preference, question: "What should no longer be added to answers?", gold: ["disclaimers"], stale: []}

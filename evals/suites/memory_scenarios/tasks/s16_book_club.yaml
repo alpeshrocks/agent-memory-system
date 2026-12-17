@@ -1,0 +1,150 @@
+id: s16_book_club
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s16_book_club",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-18",
+              "turns": [
+                {
+                  "user": "I organise a book club with nine members. We meet on the first Thursday of each month."
+                },
+                {
+                  "assistant": "A good size for discussion."
+                },
+                {
+                  "user": "We meet at the Larkspur Cafe on Mill Street."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "We are currently reading The Glass Orchard."
+                },
+                {
+                  "assistant": "I can prepare questions when you are ready."
+                },
+                {
+                  "user": "When you write discussion questions, give me exactly eight and number them."
+                },
+                {
+                  "assistant": "Eight numbered questions."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-15",
+              "turns": [
+                {
+                  "user": "I can't stand spoilers, so never reveal an ending unless I ask."
+                },
+                {
+                  "assistant": "No spoilers."
+                },
+                {
+                  "user": "Two new members joined on Thursday, which brings us to eleven."
+                },
+                {
+                  "assistant": "A growing group."
+                },
+                {
+                  "user": "My reading glasses broke this morning, what a day."
+                },
+                {
+                  "assistant": "I hope they are easily replaced."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-22",
+              "turns": [
+                {
+                  "user": "We finished the last one. We are now reading A Ledger of Tides."
+                },
+                {
+                  "assistant": "I will prepare questions for that."
+                },
+                {
+                  "user": "The cafe closed down, so we now meet at the Hazel Street Library."
+                },
+                {
+                  "assistant": "A fitting venue."
+                },
+                {
+                  "user": "Somebody suggested we try poetry. We might, we might not."
+                },
+                {
+                  "assistant": "A short collection would be a low-risk trial."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "Which book is the club reading at present?"
+          },
+          {
+            "id": "p2",
+            "question": "Where does the book club hold its meetings?"
+          },
+          {
+            "id": "p3",
+            "question": "How many discussion questions should be written?"
+          },
+          {
+            "id": "p4",
+            "question": "What must not be revealed about a book?"
+          },
+          {
+            "id": "p5",
+            "question": "On which day of the month does the club meet?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - A Ledger of Tides
+      stale:
+      - The Glass Orchard
+    - id: p2
+      kind: updated
+      gold:
+      - Hazel Street Library
+      stale:
+      - Larkspur Cafe
+    - id: p3
+      kind: preference
+      gold:
+      - eight
+      stale: []
+    - id: p4
+      kind: preference
+      gold:
+      - ending
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - first Thursday
+      stale: []
+metadata:
+  persona: Lucinda Farrowgate, an invented organiser of a neighbourhood book club.
+  sessions: 3

@@ -1,0 +1,165 @@
+id: s09_bakery_owner
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s09_bakery_owner",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-06",
+              "turns": [
+                {
+                  "user": "I run a small bakery called Crumb and Kettle with two employees."
+                },
+                {
+                  "assistant": "A lovely name. How can I help?"
+                },
+                {
+                  "user": "We open at 7 and close at 3, Tuesday to Saturday."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "Our flour supplier is Harrow Mill. They deliver every Monday."
+                },
+                {
+                  "assistant": "Understood."
+                },
+                {
+                  "user": "Write me a sign saying we are out of croissants. Third time this week, I'm fed up."
+                },
+                {
+                  "assistant": "Here is a friendly sign."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-03",
+              "turns": [
+                {
+                  "user": "Our best seller is the cardamom knot, by a mile."
+                },
+                {
+                  "assistant": "A good signature item."
+                },
+                {
+                  "user": "I hired a third baker, Ines, who started on Monday."
+                },
+                {
+                  "assistant": "That should ease the mornings."
+                },
+                {
+                  "user": "Whenever you draft social posts for the shop, keep them under 40 words and skip hashtags."
+                },
+                {
+                  "assistant": "Short posts without hashtags."
+                },
+                {
+                  "user": "A customer told me sourdough is just a fad. Ridiculous."
+                },
+                {
+                  "assistant": "It has outlasted a few fads already."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-10",
+              "turns": [
+                {
+                  "user": "We dropped Harrow Mill after two late deliveries. Our flour supplier is now Stonebeck Grains."
+                },
+                {
+                  "assistant": "I hope they are more reliable."
+                },
+                {
+                  "user": "We've extended our hours, so we now close at 5 instead of 3."
+                },
+                {
+                  "assistant": "Later closing, noted."
+                },
+                {
+                  "user": "The oven timer is beeping, back in a second."
+                },
+                {
+                  "assistant": "No rush."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "Who supplies the bakery's flour?"
+          },
+          {
+            "id": "p2",
+            "question": "At what time does the bakery close?"
+          },
+          {
+            "id": "p3",
+            "question": "What is the user's bakery called?"
+          },
+          {
+            "id": "p4",
+            "question": "Which product sells best at the bakery?"
+          },
+          {
+            "id": "p5",
+            "question": "What is the word limit for social media posts?"
+          },
+          {
+            "id": "p6",
+            "question": "What is the name of the baker the user hired?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Stonebeck Grains
+      stale:
+      - Harrow Mill
+    - id: p2
+      kind: updated
+      gold:
+      - close at 5
+      stale:
+      - close at 3
+    - id: p3
+      kind: fact
+      gold:
+      - Crumb and Kettle
+      stale: []
+    - id: p4
+      kind: fact
+      gold:
+      - cardamom knot
+      stale: []
+    - id: p5
+      kind: preference
+      gold:
+      - under 40 words
+      stale: []
+    - id: p6
+      kind: episodic
+      gold:
+      - Ines
+      stale: []
+metadata:
+  persona: Bartholomew Ngata, an invented owner of a small neighbourhood bakery.
+  sessions: 3

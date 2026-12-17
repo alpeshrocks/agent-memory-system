@@ -1,0 +1,158 @@
+id: s02_home_cook
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s02_home_cook",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-02-02",
+              "turns": [
+                {
+                  "user": "I'm vegetarian, so no meat or fish in anything you suggest."
+                },
+                {
+                  "assistant": "Understood. Vegetarian suggestions only."
+                },
+                {
+                  "user": "When I ask for recipes, always use metric quantities. Cups confuse me."
+                },
+                {
+                  "assistant": "Grams and millilitres from now on."
+                },
+                {
+                  "user": "I'm allergic to walnuts, by the way. Other nuts are fine."
+                },
+                {
+                  "assistant": "I will leave walnuts out."
+                },
+                {
+                  "user": "What can I make tonight with aubergine and chickpeas? I'm starving."
+                },
+                {
+                  "assistant": "A quick aubergine and chickpea curry would work."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-20",
+              "turns": [
+                {
+                  "user": "I bought a pressure cooker last weekend and I'm still a bit scared of it."
+                },
+                {
+                  "assistant": "They are safer than their reputation. Start with beans."
+                },
+                {
+                  "user": "My oven is a small fan oven that runs hot, so shave ten degrees off any baking temperature."
+                },
+                {
+                  "assistant": "I will reduce oven temperatures by ten degrees."
+                },
+                {
+                  "user": "My neighbour says cumin goes with everything. Is that true?"
+                },
+                {
+                  "assistant": "It suits a lot of savoury dishes, not all."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-18",
+              "turns": [
+                {
+                  "user": "Actually, I've gone pescatarian since we last talked. Fish is back on the menu, meat still isn't."
+                },
+                {
+                  "assistant": "Fish is fine then, still no meat."
+                },
+                {
+                  "user": "Keep recipes to four ingredients or fewer on weeknights, please, from now on."
+                },
+                {
+                  "assistant": "Short weeknight recipes it is."
+                },
+                {
+                  "user": "I burnt the rice again today. So annoying."
+                },
+                {
+                  "assistant": "Lower heat and a tight lid usually solve it."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "What diet does the user follow at the moment?"
+          },
+          {
+            "id": "p2",
+            "question": "Which nut must be left out of the user's food?"
+          },
+          {
+            "id": "p3",
+            "question": "Which measurement system should recipe quantities use?"
+          },
+          {
+            "id": "p4",
+            "question": "What kitchen appliance did the user buy in February?"
+          },
+          {
+            "id": "p5",
+            "question": "How many ingredients may a weeknight recipe have?"
+          },
+          {
+            "id": "p6",
+            "question": "What kind of oven does the user have?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - pescatarian
+      stale:
+      - vegetarian
+    - id: p2
+      kind: fact
+      gold:
+      - walnuts
+      stale: []
+    - id: p3
+      kind: preference
+      gold:
+      - metric
+      stale: []
+    - id: p4
+      kind: episodic
+      gold:
+      - pressure cooker
+      stale: []
+    - id: p5
+      kind: preference
+      gold:
+      - four ingredients
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - fan oven
+      stale: []
+metadata:
+  persona: Tomasz Wierzba, an invented home cook whose diet and kitchen equipment change.
+  sessions: 3

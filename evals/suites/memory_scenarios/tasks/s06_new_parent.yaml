@@ -1,0 +1,164 @@
+id: s06_new_parent
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s06_new_parent",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-02-10",
+              "turns": [
+                {
+                  "user": "We have a four-month-old daughter called Wren, so my schedule is chaos."
+                },
+                {
+                  "assistant": "Congratulations, and good luck with the sleep."
+                },
+                {
+                  "user": "I work as a structural engineer, three days a week since the baby arrived."
+                },
+                {
+                  "assistant": "A sensible arrangement."
+                },
+                {
+                  "user": "Never schedule anything for me before 9 in the morning. Mornings are feeding time."
+                },
+                {
+                  "assistant": "Nothing before nine."
+                },
+                {
+                  "user": "She finally slept four hours in a row last night. Miracle."
+                },
+                {
+                  "assistant": "That is progress."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-03-03",
+              "turns": [
+                {
+                  "user": "My working days are Monday, Tuesday and Thursday."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "My partner's name is Oriel. She goes back to work in May."
+                },
+                {
+                  "assistant": "That will change the routine again."
+                },
+                {
+                  "user": "I'm so tired right now I can barely type. What is a good stroller for cobbled streets?"
+                },
+                {
+                  "assistant": "Look for large air-filled wheels and good suspension."
+                },
+                {
+                  "user": "Please keep answers short, I usually read them one-handed."
+                },
+                {
+                  "assistant": "Short answers."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-04-14",
+              "turns": [
+                {
+                  "user": "Change of plan at work: my working days are now Monday, Wednesday and Friday."
+                },
+                {
+                  "assistant": "Updated."
+                },
+                {
+                  "user": "Wren started nursery last week at a place called Little Alders."
+                },
+                {
+                  "assistant": "A big step for everyone."
+                },
+                {
+                  "user": "It was sunny today so we went to the park."
+                },
+                {
+                  "assistant": "A good day for it."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "On which days of the week does the user work?"
+          },
+          {
+            "id": "p2",
+            "question": "What is the user's daughter called?"
+          },
+          {
+            "id": "p3",
+            "question": "What is the earliest time something may be scheduled for the user?"
+          },
+          {
+            "id": "p4",
+            "question": "What is the user's profession?"
+          },
+          {
+            "id": "p5",
+            "question": "What is the name of the user's partner?"
+          },
+          {
+            "id": "p6",
+            "question": "Which nursery did the user's daughter start at?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Monday, Wednesday and Friday
+      stale:
+      - Monday, Tuesday and Thursday
+    - id: p2
+      kind: fact
+      gold:
+      - Wren
+      stale: []
+    - id: p3
+      kind: preference
+      gold:
+      - 9 in the morning
+      stale: []
+    - id: p4
+      kind: fact
+      gold:
+      - structural engineer
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - Oriel
+      stale: []
+    - id: p6
+      kind: episodic
+      gold:
+      - Little Alders
+      stale: []
+metadata:
+  persona: Dariusz Penhallow, an invented new parent juggling work and a baby.
+  sessions: 3

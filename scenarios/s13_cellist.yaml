@@ -1,0 +1,50 @@
+id: s13_cellist
+split: heldout
+persona: "Callum Abernethy-Soto, an invented amateur cellist in a community orchestra."
+sessions:
+  - id: s1
+    date: "2026-01-09"
+    turns:
+      - user: "I play cello in the Greywater Community Orchestra."
+        durable: ["I play cello in the Greywater Community Orchestra"]
+      - assistant: "Wonderful. How long have you played?"
+      - user: "Since I was nine. Our rehearsals are on Wednesday nights."
+        durable: ["Our rehearsals are on Wednesday nights"]
+      - assistant: "Noted."
+      - user: "I practise for 40 minutes every morning before work."
+        durable: ["I practise for 40 minutes every morning before work"]
+      - assistant: "A disciplined routine."
+      - user: "My A string snapped yesterday, typical. Which strings are warm sounding?"
+      - assistant: "Gut-core strings tend to sound warmest."
+  - id: s2
+    date: "2026-02-06"
+    turns:
+      - user: "We're preparing Dvorak's eighth symphony for the spring concert on 18 April."
+        durable: ["We're preparing Dvorak's eighth symphony for the spring concert on 18 April"]
+      - assistant: "A cello-friendly piece."
+      - user: "My teacher is Mrs Halloran. She insists on scales first."
+        durable: ["My teacher is Mrs Halloran"]
+      - assistant: "Sensible."
+      - user: "Explain music theory to me with as little jargon as you can, always."
+        durable: ["Explain music theory to me with as little jargon as you can, always"]
+      - assistant: "Plain language."
+      - user: "The bus was late again."
+      - assistant: "Frustrating."
+  - id: s3
+    date: "2026-03-13"
+    turns:
+      - user: "The hall was double booked, so rehearsals have moved to Monday nights."
+        durable: ["rehearsals have moved to Monday nights"]
+      - assistant: "Monday nights now."
+      - user: "I was made principal cello last week. Still can't quite believe it."
+        durable: ["I was made principal cello last week"]
+      - assistant: "Congratulations."
+      - user: "Maybe I'll take up the viola da gamba one day."
+      - assistant: "A beautiful instrument."
+probes:
+  - {id: p1, kind: updated, question: "On which night does the orchestra rehearse?", gold: ["Monday nights"], stale: ["Wednesday nights"]}
+  - {id: p2, kind: fact, question: "Which orchestra does the user play in?", gold: ["Greywater Community Orchestra"], stale: []}
+  - {id: p3, kind: fact, question: "Who teaches the user the cello?", gold: ["Halloran"], stale: []}
+  - {id: p4, kind: preference, question: "How should music theory be explained to the user?", gold: ["little jargon"], stale: []}
+  - {id: p5, kind: episodic, question: "What position was the user given in the orchestra?", gold: ["principal cello"], stale: []}
+  - {id: p6, kind: fact, question: "How long does the user practise each morning?", gold: ["40 minutes"], stale: []}

@@ -1,0 +1,165 @@
+id: s17_bike_commuter
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s17_bike_commuter",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-02-02",
+              "turns": [
+                {
+                  "user": "I commute by bike, 11 kilometres each way along the canal."
+                },
+                {
+                  "assistant": "A pleasant route."
+                },
+                {
+                  "user": "My bike is a steel Tarn Wayfarer with hub gears."
+                },
+                {
+                  "assistant": "Low maintenance."
+                },
+                {
+                  "user": "I'm 191 centimetres tall, so sizing advice should assume a large frame."
+                },
+                {
+                  "assistant": "Large frames, noted."
+                },
+                {
+                  "user": "A van nearly clipped me this morning. Still shaking."
+                },
+                {
+                  "assistant": "I am glad you are safe."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-03-01",
+              "turns": [
+                {
+                  "user": "I fixed my first puncture by myself on Friday."
+                },
+                {
+                  "assistant": "A useful skill."
+                },
+                {
+                  "user": "I prefer step-by-step repair instructions with the tools listed first."
+                },
+                {
+                  "assistant": "Tools first, then steps."
+                },
+                {
+                  "user": "My office is in the Dunmore Quay building."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "Is it going to rain tomorrow?"
+                },
+                {
+                  "assistant": "I cannot see a forecast, sorry."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-04-05",
+              "turns": [
+                {
+                  "user": "The Tarn was stolen. My bike is now an aluminium Kestrel Sprint."
+                },
+                {
+                  "assistant": "Sorry about the theft."
+                },
+                {
+                  "user": "We relocated, so my office is now in Harbour Row, which makes the commute 7 kilometres."
+                },
+                {
+                  "assistant": "A shorter ride."
+                },
+                {
+                  "user": "I joined the Thursday evening group ride with the Canalside Wheelers."
+                },
+                {
+                  "assistant": "Group rides are good motivation."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "What bicycle does the user ride?"
+          },
+          {
+            "id": "p2",
+            "question": "Where is the user's office located?"
+          },
+          {
+            "id": "p3",
+            "question": "How tall is the user?"
+          },
+          {
+            "id": "p4",
+            "question": "How should repair instructions be laid out?"
+          },
+          {
+            "id": "p5",
+            "question": "What repair did the user manage alone?"
+          },
+          {
+            "id": "p6",
+            "question": "Which cycling group does the user ride with?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Kestrel Sprint
+      stale:
+      - Tarn Wayfarer
+    - id: p2
+      kind: updated
+      gold:
+      - Harbour Row
+      stale:
+      - Dunmore Quay
+    - id: p3
+      kind: fact
+      gold:
+      - 191 centimetres
+      stale: []
+    - id: p4
+      kind: preference
+      gold:
+      - tools listed first
+      stale: []
+    - id: p5
+      kind: episodic
+      gold:
+      - puncture
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - Canalside Wheelers
+      stale: []
+metadata:
+  persona: Osvaldo Krishnamurthy, an invented commuter who cycles to work.
+  sessions: 3

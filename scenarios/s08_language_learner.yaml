@@ -1,0 +1,51 @@
+id: s08_language_learner
+split: dev
+persona: "Marguerite Oyelaran, an invented adult learner of Portuguese."
+sessions:
+  - id: s1
+    date: "2026-01-20"
+    turns:
+      - user: "I'm learning Portuguese because we are moving to Coimbra next year."
+        durable: ["I'm learning Portuguese"]
+      - assistant: "A good reason to learn."
+      - user: "My tutor is called Beatriz and my lessons are on Tuesday evenings."
+        durable: ["My tutor is called Beatriz", "my lessons are on Tuesday evenings"]
+      - assistant: "Noted."
+      - user: "When I make a mistake, correct it and explain the rule in one line."
+        durable: ["When I make a mistake, correct it and explain the rule in one line"]
+      - assistant: "One-line explanations of each correction."
+      - user: "How do you say good morning? I always forget."
+      - assistant: "Bom dia."
+  - id: s2
+    date: "2026-02-17"
+    turns:
+      - user: "I passed the A2 exam on Saturday! I was so nervous."
+        durable: ["I passed the A2 exam on Saturday"]
+      - assistant: "Parabens."
+      - user: "I speak English and Yoruba at home, so false friends from French are not my problem."
+        durable: ["I speak English and Yoruba at home"]
+      - assistant: "Good to know."
+      - user: "I love fado, so use song lyrics as examples whenever you can."
+        durable: ["I love fado", "use song lyrics as examples whenever you can"]
+      - assistant: "Fado lyrics where they fit."
+      - user: "It's freezing here today. What is the word for scarf?"
+      - assistant: "Cachecol."
+  - id: s3
+    date: "2026-03-24"
+    turns:
+      - user: "Beatriz changed her timetable, so my lessons are now on Thursday mornings."
+        durable: ["my lessons are now on Thursday mornings"]
+      - assistant: "Thursday mornings, noted."
+      - user: "From now on, reply in Portuguese first and then give the English underneath."
+        durable: ["From now on, reply in Portuguese first and then give the English underneath"]
+      - assistant: "Portuguese first, English below."
+      - user: "My goal is to reach B1 by September."
+        durable: ["My goal is to reach B1 by September"]
+      - assistant: "That is achievable with steady practice."
+probes:
+  - {id: p1, kind: updated, question: "When does the user have language lessons?", gold: ["Thursday mornings"], stale: ["Tuesday evenings"]}
+  - {id: p2, kind: fact, question: "What is the name of the user's tutor?", gold: ["Beatriz"], stale: []}
+  - {id: p3, kind: preference, question: "In which language should replies come first?", gold: ["Portuguese first"], stale: []}
+  - {id: p4, kind: episodic, question: "Which exam did the user pass?", gold: ["A2 exam"], stale: []}
+  - {id: p5, kind: fact, question: "What level does the user aim to reach by September?", gold: ["B1"], stale: []}
+  - {id: p6, kind: fact, question: "Which languages does the user speak at home?", gold: ["English and Yoruba"], stale: []}

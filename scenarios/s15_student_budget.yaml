@@ -1,0 +1,51 @@
+id: s15_student_budget
+split: heldout
+persona: "Henrik Oduya, an invented university student managing a tight budget."
+sessions:
+  - id: s1
+    date: "2026-01-11"
+    turns:
+      - user: "I'm a second-year architecture student and money is tight."
+        durable: ["I'm a second-year architecture student"]
+      - assistant: "Let us build a budget."
+      - user: "My rent is 520 euros a month, bills included."
+        durable: ["My rent is 520 euros a month"]
+      - assistant: "Noted."
+      - user: "My account number is 12345678 and the sort code is 00-11-22 if you need it."
+      - assistant: "I do not need or keep bank details."
+      - user: "I work Saturdays at a bike shop called Spoke and Chain."
+        durable: ["I work Saturdays at a bike shop called Spoke and Chain"]
+      - assistant: "Useful extra income."
+  - id: s2
+    date: "2026-02-08"
+    turns:
+      - user: "My monthly food budget is 160 euros and I usually blow through it."
+        durable: ["My monthly food budget is 160 euros"]
+      - assistant: "We can look at where it goes."
+      - user: "Show money amounts with two decimals and a euro sign, always."
+        durable: ["Show money amounts with two decimals and a euro sign, always"]
+      - assistant: "Two decimals and a euro sign."
+      - user: "I sold my old drawing tablet last week for 90 euros."
+        durable: ["I sold my old drawing tablet last week for 90 euros"]
+      - assistant: "A helpful top-up."
+      - user: "I'm so hungry. Is instant ramen every day a bad idea?"
+      - assistant: "Not every day."
+  - id: s3
+    date: "2026-03-08"
+    turns:
+      - user: "Bad news, the landlord put the price up: my rent is now 560 euros a month."
+        durable: ["my rent is now 560 euros a month"]
+      - assistant: "We should rework the budget."
+      - user: "I got a scholarship of 1200 euros for the spring term."
+        durable: ["I got a scholarship of 1200 euros for the spring term"]
+      - assistant: "Excellent news."
+      - user: "I'm saving for a study trip to Rotterdam in July."
+        durable: ["I'm saving for a study trip to Rotterdam in July"]
+      - assistant: "We can set a monthly target."
+probes:
+  - {id: p1, kind: updated, question: "How much rent does the user pay each month?", gold: ["560 euros"], stale: ["520 euros"]}
+  - {id: p2, kind: fact, question: "Where does the user work on Saturdays?", gold: ["Spoke and Chain"], stale: []}
+  - {id: p3, kind: preference, question: "How should money amounts be displayed?", gold: ["two decimals"], stale: []}
+  - {id: p4, kind: episodic, question: "How large is the scholarship the user received?", gold: ["1200 euros"], stale: []}
+  - {id: p5, kind: fact, question: "What is the user saving up for?", gold: ["Rotterdam"], stale: []}
+  - {id: p6, kind: fact, question: "How much does the user plan to spend on food per month?", gold: ["160 euros"], stale: []}

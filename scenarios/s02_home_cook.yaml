@@ -1,0 +1,47 @@
+id: s02_home_cook
+split: dev
+persona: "Tomasz Wierzba, an invented home cook whose diet and kitchen equipment change."
+sessions:
+  - id: s1
+    date: "2026-02-02"
+    turns:
+      - user: "I'm vegetarian, so no meat or fish in anything you suggest."
+        durable: ["I'm vegetarian"]
+      - assistant: "Understood. Vegetarian suggestions only."
+      - user: "When I ask for recipes, always use metric quantities. Cups confuse me."
+        durable: ["When I ask for recipes, always use metric quantities"]
+      - assistant: "Grams and millilitres from now on."
+      - user: "I'm allergic to walnuts, by the way. Other nuts are fine."
+        durable: ["I'm allergic to walnuts"]
+      - assistant: "I will leave walnuts out."
+      - user: "What can I make tonight with aubergine and chickpeas? I'm starving."
+      - assistant: "A quick aubergine and chickpea curry would work."
+  - id: s2
+    date: "2026-02-20"
+    turns:
+      - user: "I bought a pressure cooker last weekend and I'm still a bit scared of it."
+        durable: ["I bought a pressure cooker last weekend"]
+      - assistant: "They are safer than their reputation. Start with beans."
+      - user: "My oven is a small fan oven that runs hot, so shave ten degrees off any baking temperature."
+        durable: ["My oven is a small fan oven that runs hot", "shave ten degrees off any baking temperature"]
+      - assistant: "I will reduce oven temperatures by ten degrees."
+      - user: "My neighbour says cumin goes with everything. Is that true?"
+      - assistant: "It suits a lot of savoury dishes, not all."
+  - id: s3
+    date: "2026-03-18"
+    turns:
+      - user: "Actually, I've gone pescatarian since we last talked. Fish is back on the menu, meat still isn't."
+        durable: ["I've gone pescatarian"]
+      - assistant: "Fish is fine then, still no meat."
+      - user: "Keep recipes to four ingredients or fewer on weeknights, please, from now on."
+        durable: ["Keep recipes to four ingredients or fewer on weeknights"]
+      - assistant: "Short weeknight recipes it is."
+      - user: "I burnt the rice again today. So annoying."
+      - assistant: "Lower heat and a tight lid usually solve it."
+probes:
+  - {id: p1, kind: updated, question: "What diet does the user follow at the moment?", gold: ["pescatarian"], stale: ["vegetarian"]}
+  - {id: p2, kind: fact, question: "Which nut must be left out of the user's food?", gold: ["walnuts"], stale: []}
+  - {id: p3, kind: preference, question: "Which measurement system should recipe quantities use?", gold: ["metric"], stale: []}
+  - {id: p4, kind: episodic, question: "What kitchen appliance did the user buy in February?", gold: ["pressure cooker"], stale: []}
+  - {id: p5, kind: preference, question: "How many ingredients may a weeknight recipe have?", gold: ["four ingredients"], stale: []}
+  - {id: p6, kind: fact, question: "What kind of oven does the user have?", gold: ["fan oven"], stale: []}

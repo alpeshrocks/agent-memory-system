@@ -1,0 +1,165 @@
+id: s05_freelance_illustrator
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s05_freelance_illustrator",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-08",
+              "turns": [
+                {
+                  "user": "I'm a freelance illustrator, mostly children's books and the odd poster."
+                },
+                {
+                  "assistant": "Lovely line of work."
+                },
+                {
+                  "user": "My hourly rate is 55 euros. Quote everything in euros please, always."
+                },
+                {
+                  "assistant": "Euros throughout."
+                },
+                {
+                  "user": "I use Fennel Invoice for my invoicing. It is clunky but it works."
+                },
+                {
+                  "assistant": "Understood."
+                },
+                {
+                  "user": "Can you write a polite reminder for a client who is two weeks late paying?"
+                },
+                {
+                  "assistant": "Here is a short, friendly reminder."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-05",
+              "turns": [
+                {
+                  "user": "My biggest client is Lanternfish Press. They send me two books a year."
+                },
+                {
+                  "assistant": "A steady anchor client is valuable."
+                },
+                {
+                  "user": "On Tuesday I signed a contract for a picture book called The Salt Garden."
+                },
+                {
+                  "assistant": "Congratulations."
+                },
+                {
+                  "user": "I like my emails to clients to be warm but brief, no more than five sentences."
+                },
+                {
+                  "assistant": "Warm and brief, five sentences at most."
+                },
+                {
+                  "user": "My back hurts from hunching over the tablet all day."
+                },
+                {
+                  "assistant": "A short stretch every hour helps."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-12",
+              "turns": [
+                {
+                  "user": "I raised my prices in March, so my hourly rate is now 65 euros."
+                },
+                {
+                  "assistant": "Noted, 65 euros per hour."
+                },
+                {
+                  "user": "I switched from Fennel Invoice to Paperkite for invoicing. Much less clicking."
+                },
+                {
+                  "assistant": "Good to hear."
+                },
+                {
+                  "user": "Do you think teal and ochre work together? Just curious."
+                },
+                {
+                  "assistant": "They can, especially with a neutral between them."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "How much does the user charge per hour?"
+          },
+          {
+            "id": "p2",
+            "question": "Which invoicing software does the user rely on?"
+          },
+          {
+            "id": "p3",
+            "question": "Who is the user's most important client?"
+          },
+          {
+            "id": "p4",
+            "question": "In which currency should prices be quoted?"
+          },
+          {
+            "id": "p5",
+            "question": "What is the title of the picture book the user signed a contract for?"
+          },
+          {
+            "id": "p6",
+            "question": "How long may client emails be?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - 65 euros
+      stale:
+      - 55 euros
+    - id: p2
+      kind: updated
+      gold:
+      - Paperkite
+      stale:
+      - Fennel Invoice
+    - id: p3
+      kind: fact
+      gold:
+      - Lanternfish Press
+      stale: []
+    - id: p4
+      kind: preference
+      gold:
+      - euros
+      stale: []
+    - id: p5
+      kind: episodic
+      gold:
+      - The Salt Garden
+      stale: []
+    - id: p6
+      kind: preference
+      gold:
+      - five sentences
+      stale: []
+metadata:
+  persona: Solveig Marchetti, an invented freelance illustrator managing clients and invoices.
+  sessions: 3

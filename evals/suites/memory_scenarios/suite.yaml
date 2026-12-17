@@ -1,0 +1,9 @@
+name: memory_scenarios
+description: 'Twenty authored multi-session scenarios. The agent replays the sessions through a memory
+  condition and answers the probes; the check scores what was injected against gold answers and stale
+  values. Deterministic and offline: one trial is enough.'
+budget:
+  max_steps: 64
+  max_tokens: 200000
+  max_seconds: 120
+trials: 1

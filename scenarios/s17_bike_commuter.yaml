@@ -1,0 +1,51 @@
+id: s17_bike_commuter
+split: heldout
+persona: "Osvaldo Krishnamurthy, an invented commuter who cycles to work."
+sessions:
+  - id: s1
+    date: "2026-02-02"
+    turns:
+      - user: "I commute by bike, 11 kilometres each way along the canal."
+        durable: ["I commute by bike, 11 kilometres each way along the canal"]
+      - assistant: "A pleasant route."
+      - user: "My bike is a steel Tarn Wayfarer with hub gears."
+        durable: ["My bike is a steel Tarn Wayfarer with hub gears"]
+      - assistant: "Low maintenance."
+      - user: "I'm 191 centimetres tall, so sizing advice should assume a large frame."
+        durable: ["I'm 191 centimetres tall"]
+      - assistant: "Large frames, noted."
+      - user: "A van nearly clipped me this morning. Still shaking."
+      - assistant: "I am glad you are safe."
+  - id: s2
+    date: "2026-03-01"
+    turns:
+      - user: "I fixed my first puncture by myself on Friday."
+        durable: ["I fixed my first puncture by myself on Friday"]
+      - assistant: "A useful skill."
+      - user: "I prefer step-by-step repair instructions with the tools listed first."
+        durable: ["I prefer step-by-step repair instructions with the tools listed first"]
+      - assistant: "Tools first, then steps."
+      - user: "My office is in the Dunmore Quay building."
+        durable: ["My office is in the Dunmore Quay building"]
+      - assistant: "Noted."
+      - user: "Is it going to rain tomorrow?"
+      - assistant: "I cannot see a forecast, sorry."
+  - id: s3
+    date: "2026-04-05"
+    turns:
+      - user: "The Tarn was stolen. My bike is now an aluminium Kestrel Sprint."
+        durable: ["My bike is now an aluminium Kestrel Sprint"]
+      - assistant: "Sorry about the theft."
+      - user: "We relocated, so my office is now in Harbour Row, which makes the commute 7 kilometres."
+        durable: ["my office is now in Harbour Row"]
+      - assistant: "A shorter ride."
+      - user: "I joined the Thursday evening group ride with the Canalside Wheelers."
+        durable: ["I joined the Thursday evening group ride with the Canalside Wheelers"]
+      - assistant: "Group rides are good motivation."
+probes:
+  - {id: p1, kind: updated, question: "What bicycle does the user ride?", gold: ["Kestrel Sprint"], stale: ["Tarn Wayfarer"]}
+  - {id: p2, kind: updated, question: "Where is the user's office located?", gold: ["Harbour Row"], stale: ["Dunmore Quay"]}
+  - {id: p3, kind: fact, question: "How tall is the user?", gold: ["191 centimetres"], stale: []}
+  - {id: p4, kind: preference, question: "How should repair instructions be laid out?", gold: ["tools listed first"], stale: []}
+  - {id: p5, kind: episodic, question: "What repair did the user manage alone?", gold: ["puncture"], stale: []}
+  - {id: p6, kind: fact, question: "Which cycling group does the user ride with?", gold: ["Canalside Wheelers"], stale: []}

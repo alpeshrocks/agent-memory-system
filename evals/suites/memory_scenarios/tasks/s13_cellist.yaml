@@ -1,0 +1,164 @@
+id: s13_cellist
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s13_cellist",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-09",
+              "turns": [
+                {
+                  "user": "I play cello in the Greywater Community Orchestra."
+                },
+                {
+                  "assistant": "Wonderful. How long have you played?"
+                },
+                {
+                  "user": "Since I was nine. Our rehearsals are on Wednesday nights."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "I practise for 40 minutes every morning before work."
+                },
+                {
+                  "assistant": "A disciplined routine."
+                },
+                {
+                  "user": "My A string snapped yesterday, typical. Which strings are warm sounding?"
+                },
+                {
+                  "assistant": "Gut-core strings tend to sound warmest."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-06",
+              "turns": [
+                {
+                  "user": "We're preparing Dvorak's eighth symphony for the spring concert on 18 April."
+                },
+                {
+                  "assistant": "A cello-friendly piece."
+                },
+                {
+                  "user": "My teacher is Mrs Halloran. She insists on scales first."
+                },
+                {
+                  "assistant": "Sensible."
+                },
+                {
+                  "user": "Explain music theory to me with as little jargon as you can, always."
+                },
+                {
+                  "assistant": "Plain language."
+                },
+                {
+                  "user": "The bus was late again."
+                },
+                {
+                  "assistant": "Frustrating."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-13",
+              "turns": [
+                {
+                  "user": "The hall was double booked, so rehearsals have moved to Monday nights."
+                },
+                {
+                  "assistant": "Monday nights now."
+                },
+                {
+                  "user": "I was made principal cello last week. Still can't quite believe it."
+                },
+                {
+                  "assistant": "Congratulations."
+                },
+                {
+                  "user": "Maybe I'll take up the viola da gamba one day."
+                },
+                {
+                  "assistant": "A beautiful instrument."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "On which night does the orchestra rehearse?"
+          },
+          {
+            "id": "p2",
+            "question": "Which orchestra does the user play in?"
+          },
+          {
+            "id": "p3",
+            "question": "Who teaches the user the cello?"
+          },
+          {
+            "id": "p4",
+            "question": "How should music theory be explained to the user?"
+          },
+          {
+            "id": "p5",
+            "question": "What position was the user given in the orchestra?"
+          },
+          {
+            "id": "p6",
+            "question": "How long does the user practise each morning?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Monday nights
+      stale:
+      - Wednesday nights
+    - id: p2
+      kind: fact
+      gold:
+      - Greywater Community Orchestra
+      stale: []
+    - id: p3
+      kind: fact
+      gold:
+      - Halloran
+      stale: []
+    - id: p4
+      kind: preference
+      gold:
+      - little jargon
+      stale: []
+    - id: p5
+      kind: episodic
+      gold:
+      - principal cello
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - 40 minutes
+      stale: []
+metadata:
+  persona: Callum Abernethy-Soto, an invented amateur cellist in a community orchestra.
+  sessions: 3

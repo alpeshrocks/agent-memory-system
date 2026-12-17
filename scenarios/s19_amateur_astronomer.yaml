@@ -1,0 +1,48 @@
+id: s19_amateur_astronomer
+split: heldout
+persona: "Jarrah Whitcombe, an invented amateur astronomer."
+sessions:
+  - id: s1
+    date: "2026-01-16"
+    turns:
+      - user: "I do visual astronomy from my back garden with a 130 mm reflector."
+        durable: ["I do visual astronomy from my back garden with a 130 mm reflector"]
+      - assistant: "A capable starter telescope."
+      - user: "My skies are Bortle 6, so faint galaxies are mostly out of reach."
+        durable: ["My skies are Bortle 6"]
+      - assistant: "Planets, doubles and bright clusters then."
+      - user: "I'm a member of the Pennant Astronomical Society."
+        durable: ["I'm a member of the Pennant Astronomical Society"]
+      - assistant: "Clubs are great for dark-site trips."
+      - user: "It has been cloudy for nine nights straight. Typical."
+      - assistant: "The new-equipment curse."
+  - id: s2
+    date: "2026-02-13"
+    turns:
+      - user: "Give coordinates as right ascension and declination, never as altitude and azimuth."
+        durable: ["Give coordinates as right ascension and declination, never as altitude and azimuth"]
+      - assistant: "Right ascension and declination only."
+      - user: "Last night I finally saw the Orion Nebula's trapezium split into four stars."
+        durable: ["Last night I finally saw the Orion Nebula's trapezium split into four stars"]
+      - assistant: "A classic sight."
+      - user: "I wear glasses, so eyepieces need long eye relief."
+        durable: ["I wear glasses", "eyepieces need long eye relief"]
+      - assistant: "Long eye relief, noted."
+  - id: s3
+    date: "2026-03-20"
+    turns:
+      - user: "I upgraded to a 200 mm Dobsonian, the difference is enormous."
+        durable: ["I upgraded to a 200 mm Dobsonian"]
+      - assistant: "Much more light."
+      - user: "We moved house in February and my skies are now Bortle 4."
+        durable: ["my skies are now Bortle 4"]
+      - assistant: "Galaxies are back on the list."
+      - user: "I might try astrophotography eventually, who knows."
+      - assistant: "It is a deep hobby of its own."
+probes:
+  - {id: p1, kind: updated, question: "Which telescope does the user observe with?", gold: ["200 mm Dobsonian"], stale: ["130 mm reflector"]}
+  - {id: p2, kind: updated, question: "How dark is the sky where the user observes?", gold: ["Bortle 4"], stale: ["Bortle 6"]}
+  - {id: p3, kind: fact, question: "Which astronomy club is the user in?", gold: ["Pennant Astronomical Society"], stale: []}
+  - {id: p4, kind: preference, question: "In which coordinate system should positions be given?", gold: ["right ascension and declination"], stale: []}
+  - {id: p5, kind: episodic, question: "What did the user see split into four stars?", gold: ["trapezium"], stale: []}
+  - {id: p6, kind: fact, question: "Why do the user's eyepieces need long eye relief?", gold: ["glasses"], stale: []}

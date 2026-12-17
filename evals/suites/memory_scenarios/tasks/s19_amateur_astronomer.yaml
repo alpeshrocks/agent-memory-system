@@ -1,0 +1,159 @@
+id: s19_amateur_astronomer
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s19_amateur_astronomer",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-16",
+              "turns": [
+                {
+                  "user": "I do visual astronomy from my back garden with a 130 mm reflector."
+                },
+                {
+                  "assistant": "A capable starter telescope."
+                },
+                {
+                  "user": "My skies are Bortle 6, so faint galaxies are mostly out of reach."
+                },
+                {
+                  "assistant": "Planets, doubles and bright clusters then."
+                },
+                {
+                  "user": "I'm a member of the Pennant Astronomical Society."
+                },
+                {
+                  "assistant": "Clubs are great for dark-site trips."
+                },
+                {
+                  "user": "It has been cloudy for nine nights straight. Typical."
+                },
+                {
+                  "assistant": "The new-equipment curse."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-13",
+              "turns": [
+                {
+                  "user": "Give coordinates as right ascension and declination, never as altitude and azimuth."
+                },
+                {
+                  "assistant": "Right ascension and declination only."
+                },
+                {
+                  "user": "Last night I finally saw the Orion Nebula's trapezium split into four stars."
+                },
+                {
+                  "assistant": "A classic sight."
+                },
+                {
+                  "user": "I wear glasses, so eyepieces need long eye relief."
+                },
+                {
+                  "assistant": "Long eye relief, noted."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-20",
+              "turns": [
+                {
+                  "user": "I upgraded to a 200 mm Dobsonian, the difference is enormous."
+                },
+                {
+                  "assistant": "Much more light."
+                },
+                {
+                  "user": "We moved house in February and my skies are now Bortle 4."
+                },
+                {
+                  "assistant": "Galaxies are back on the list."
+                },
+                {
+                  "user": "I might try astrophotography eventually, who knows."
+                },
+                {
+                  "assistant": "It is a deep hobby of its own."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "Which telescope does the user observe with?"
+          },
+          {
+            "id": "p2",
+            "question": "How dark is the sky where the user observes?"
+          },
+          {
+            "id": "p3",
+            "question": "Which astronomy club is the user in?"
+          },
+          {
+            "id": "p4",
+            "question": "In which coordinate system should positions be given?"
+          },
+          {
+            "id": "p5",
+            "question": "What did the user see split into four stars?"
+          },
+          {
+            "id": "p6",
+            "question": "Why do the user's eyepieces need long eye relief?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - 200 mm Dobsonian
+      stale:
+      - 130 mm reflector
+    - id: p2
+      kind: updated
+      gold:
+      - Bortle 4
+      stale:
+      - Bortle 6
+    - id: p3
+      kind: fact
+      gold:
+      - Pennant Astronomical Society
+      stale: []
+    - id: p4
+      kind: preference
+      gold:
+      - right ascension and declination
+      stale: []
+    - id: p5
+      kind: episodic
+      gold:
+      - trapezium
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - glasses
+      stale: []
+metadata:
+  persona: Jarrah Whitcombe, an invented amateur astronomer.
+  sessions: 3

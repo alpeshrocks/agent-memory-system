@@ -1,0 +1,47 @@
+id: s03_phd_student
+split: dev
+persona: "Anneke Duvall, an invented doctoral student in marine ecology."
+sessions:
+  - id: s1
+    date: "2026-01-12"
+    turns:
+      - user: "I'm a PhD student in marine ecology at Halvorsen University. My thesis is on kelp forest recovery."
+        durable: ["I'm a PhD student in marine ecology at Halvorsen University", "My thesis is on kelp forest recovery"]
+      - assistant: "That sounds like valuable work."
+      - user: "My supervisor is Dr Okonjo. She likes very short progress emails."
+        durable: ["My supervisor is Dr Okonjo"]
+      - assistant: "Short emails for Dr Okonjo, noted."
+      - user: "My submission deadline is 30 September. It feels far away but it isn't."
+        durable: ["My submission deadline is 30 September"]
+      - assistant: "Eight months goes quickly."
+      - user: "Could you tighten this abstract? It's too long and I'm tired."
+      - assistant: "Here is a shorter version."
+  - id: s2
+    date: "2026-02-09"
+    turns:
+      - user: "I prefer APA style for all references, and please don't use em dashes in my drafts."
+        durable: ["I prefer APA style for all references", "please don't use em dashes in my drafts"]
+      - assistant: "APA references and no em dashes."
+      - user: "Last week I presented my second chapter at the departmental seminar and it went well."
+        durable: ["Last week I presented my second chapter at the departmental seminar"]
+      - assistant: "Well done."
+      - user: "I might apply for a postdoc in Tromso. Haven't decided."
+      - assistant: "It is worth a look when the time comes."
+  - id: s3
+    date: "2026-03-23"
+    turns:
+      - user: "Small correction: my submission deadline is now 15 November, the committee granted an extension."
+        durable: ["my submission deadline is now 15 November"]
+      - assistant: "That gives you six more weeks."
+      - user: "Also, my supervisor is now Professor Lindahl, because Dr Okonjo moved abroad."
+        durable: ["my supervisor is now Professor Lindahl"]
+      - assistant: "I will keep that in mind."
+      - user: "The coffee machine in the lab is broken again."
+      - assistant: "A hard day then."
+probes:
+  - {id: p1, kind: updated, question: "When is the user's thesis submission deadline?", gold: ["15 November"], stale: ["30 September"]}
+  - {id: p2, kind: updated, question: "Who supervises the user's doctoral work?", gold: ["Lindahl"], stale: ["Okonjo"]}
+  - {id: p3, kind: fact, question: "What is the topic of the user's thesis?", gold: ["kelp forest recovery"], stale: []}
+  - {id: p4, kind: preference, question: "Which referencing style should be used for citations?", gold: ["APA"], stale: []}
+  - {id: p5, kind: episodic, question: "What did the user present at the departmental seminar?", gold: ["second chapter"], stale: []}
+  - {id: p6, kind: preference, question: "Which punctuation mark should be avoided in the user's drafts?", gold: ["em dashes"], stale: []}

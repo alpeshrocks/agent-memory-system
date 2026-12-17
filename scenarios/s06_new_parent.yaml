@@ -1,0 +1,50 @@
+id: s06_new_parent
+split: dev
+persona: "Dariusz Penhallow, an invented new parent juggling work and a baby."
+sessions:
+  - id: s1
+    date: "2026-02-10"
+    turns:
+      - user: "We have a four-month-old daughter called Wren, so my schedule is chaos."
+        durable: ["We have a four-month-old daughter called Wren"]
+      - assistant: "Congratulations, and good luck with the sleep."
+      - user: "I work as a structural engineer, three days a week since the baby arrived."
+        durable: ["I work as a structural engineer"]
+      - assistant: "A sensible arrangement."
+      - user: "Never schedule anything for me before 9 in the morning. Mornings are feeding time."
+        durable: ["Never schedule anything for me before 9 in the morning"]
+      - assistant: "Nothing before nine."
+      - user: "She finally slept four hours in a row last night. Miracle."
+      - assistant: "That is progress."
+  - id: s2
+    date: "2026-03-03"
+    turns:
+      - user: "My working days are Monday, Tuesday and Thursday."
+        durable: ["My working days are Monday, Tuesday and Thursday"]
+      - assistant: "Noted."
+      - user: "My partner's name is Oriel. She goes back to work in May."
+        durable: ["My partner's name is Oriel"]
+      - assistant: "That will change the routine again."
+      - user: "I'm so tired right now I can barely type. What is a good stroller for cobbled streets?"
+      - assistant: "Look for large air-filled wheels and good suspension."
+      - user: "Please keep answers short, I usually read them one-handed."
+        durable: ["Please keep answers short"]
+      - assistant: "Short answers."
+  - id: s3
+    date: "2026-04-14"
+    turns:
+      - user: "Change of plan at work: my working days are now Monday, Wednesday and Friday."
+        durable: ["my working days are now Monday, Wednesday and Friday"]
+      - assistant: "Updated."
+      - user: "Wren started nursery last week at a place called Little Alders."
+        durable: ["Wren started nursery last week at a place called Little Alders"]
+      - assistant: "A big step for everyone."
+      - user: "It was sunny today so we went to the park."
+      - assistant: "A good day for it."
+probes:
+  - {id: p1, kind: updated, question: "On which days of the week does the user work?", gold: ["Monday, Wednesday and Friday"], stale: ["Monday, Tuesday and Thursday"]}
+  - {id: p2, kind: fact, question: "What is the user's daughter called?", gold: ["Wren"], stale: []}
+  - {id: p3, kind: preference, question: "What is the earliest time something may be scheduled for the user?", gold: ["9 in the morning"], stale: []}
+  - {id: p4, kind: fact, question: "What is the user's profession?", gold: ["structural engineer"], stale: []}
+  - {id: p5, kind: fact, question: "What is the name of the user's partner?", gold: ["Oriel"], stale: []}
+  - {id: p6, kind: episodic, question: "Which nursery did the user's daughter start at?", gold: ["Little Alders"], stale: []}

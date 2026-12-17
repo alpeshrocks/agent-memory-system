@@ -1,0 +1,50 @@
+id: s12_product_manager
+split: heldout
+persona: "Priyanka Vasterling, an invented product manager at a logistics software company."
+sessions:
+  - id: s1
+    date: "2026-01-13"
+    turns:
+      - user: "I'm the product manager for the routing product at Mallow Freight."
+        durable: ["I'm the product manager for the routing product at Mallow Freight"]
+      - assistant: "Understood. What do you need?"
+      - user: "We run two-week sprints and our planning meeting is on Mondays."
+        durable: ["We run two-week sprints", "our planning meeting is on Mondays"]
+      - assistant: "Noted."
+      - user: "We track work in Jira. I'd like status updates as three bullet points: done, next, blocked."
+        durable: ["We track work in Jira", "I'd like status updates as three bullet points: done, next, blocked"]
+      - assistant: "Done, next, blocked."
+      - user: "Can you summarise this customer call? I have another meeting in five minutes."
+      - assistant: "Here is a summary."
+  - id: s2
+    date: "2026-02-10"
+    turns:
+      - user: "My manager is Teodor Vance, the VP of product. He hates slide decks."
+        durable: ["My manager is Teodor Vance, the VP of product"]
+      - assistant: "Documents rather than slides, then."
+      - user: "We launched the driver app beta to 200 drivers last Thursday."
+        durable: ["We launched the driver app beta to 200 drivers last Thursday"]
+      - assistant: "Good luck with the feedback."
+      - user: "Avoid the word synergy in anything you write for me. Ever."
+        durable: ["Avoid the word synergy in anything you write for me"]
+      - assistant: "Never again."
+      - user: "Honestly this week has been exhausting."
+      - assistant: "I hope it eases off."
+  - id: s3
+    date: "2026-03-17"
+    turns:
+      - user: "We moved from Jira to Linear at the start of the month."
+        durable: ["We moved from Jira to Linear"]
+      - assistant: "Noted."
+      - user: "We also changed cadence: we now run one-week sprints."
+        durable: ["we now run one-week sprints"]
+      - assistant: "Shorter cycles."
+      - user: "I'm considering a certification course, though I doubt I have time."
+      - assistant: "It can wait for a quieter quarter."
+probes:
+  - {id: p1, kind: updated, question: "Which tool does the team track work in?", gold: ["Linear"], stale: ["Jira"]}
+  - {id: p2, kind: updated, question: "How long are the team's sprints?", gold: ["one-week sprints"], stale: ["two-week sprints"]}
+  - {id: p3, kind: fact, question: "Who is the user's manager?", gold: ["Teodor Vance"], stale: []}
+  - {id: p4, kind: preference, question: "Which word must never appear in text written for the user?", gold: ["synergy"], stale: []}
+  - {id: p5, kind: episodic, question: "What did the team launch to 200 drivers?", gold: ["driver app beta"], stale: []}
+  - {id: p6, kind: preference, question: "How should status updates be structured?", gold: ["done, next, blocked"], stale: []}

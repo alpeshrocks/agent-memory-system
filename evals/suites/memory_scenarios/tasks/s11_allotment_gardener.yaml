@@ -1,0 +1,150 @@
+id: s11_allotment_gardener
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s11_allotment_gardener",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-03-01",
+              "turns": [
+                {
+                  "user": "I've got an allotment at Fernhill, plot 17. Heavy clay soil."
+                },
+                {
+                  "assistant": "Clay holds nutrients well once it is opened up."
+                },
+                {
+                  "user": "I grow mostly beans, squash and far too many courgettes."
+                },
+                {
+                  "assistant": "Courgettes do that."
+                },
+                {
+                  "user": "I garden organically, so never recommend synthetic pesticides."
+                },
+                {
+                  "assistant": "Organic methods only."
+                },
+                {
+                  "user": "There was a fox on the path this morning. Beautiful."
+                },
+                {
+                  "assistant": "A nice start to the day."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-03-29",
+              "turns": [
+                {
+                  "user": "I planted three apple trees on Saturday, all on dwarf rootstock."
+                },
+                {
+                  "assistant": "They should fruit in a few years."
+                },
+                {
+                  "user": "My watering days are Wednesday and Sunday because of the site rota."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "The slugs are winning. What can I do?"
+                },
+                {
+                  "assistant": "Beer traps, copper tape and evening patrols."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-05-03",
+              "turns": [
+                {
+                  "user": "The committee moved me to a bigger plot, so I'm on plot 32 now."
+                },
+                {
+                  "assistant": "More room for squash."
+                },
+                {
+                  "user": "The rota changed too: my watering days are now Tuesday and Saturday."
+                },
+                {
+                  "assistant": "Updated."
+                },
+                {
+                  "user": "I've stopped growing courgettes, nobody would take them any more."
+                },
+                {
+                  "assistant": "A wise retreat."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "Which plot number does the user garden on?"
+          },
+          {
+            "id": "p2",
+            "question": "On which days does the user water the plot?"
+          },
+          {
+            "id": "p3",
+            "question": "What kind of pest control must not be suggested?"
+          },
+          {
+            "id": "p4",
+            "question": "Which trees did the user plant?"
+          },
+          {
+            "id": "p5",
+            "question": "What type of soil does the user's allotment have?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - plot 32
+      stale:
+      - plot 17
+    - id: p2
+      kind: updated
+      gold:
+      - Tuesday and Saturday
+      stale:
+      - Wednesday and Sunday
+    - id: p3
+      kind: preference
+      gold:
+      - synthetic pesticides
+      stale: []
+    - id: p4
+      kind: episodic
+      gold:
+      - apple trees
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - clay
+      stale: []
+metadata:
+  persona: Emeka Thorvaldsen, an invented allotment gardener.
+  sessions: 3

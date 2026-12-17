@@ -1,0 +1,166 @@
+id: s01_relocating_engineer
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s01_relocating_engineer",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-05",
+              "turns": [
+                {
+                  "user": "Hi! Quick intro so you have some context. I live in Porto and I work at Kestrel Labs as a data engineer."
+                },
+                {
+                  "assistant": "Good to meet you. What are you working on today?"
+                },
+                {
+                  "user": "Mostly pipeline clean-up. By the way, please always give distances in kilometres."
+                },
+                {
+                  "assistant": "Noted, kilometres it is."
+                },
+                {
+                  "user": "Ugh, the wifi in this cafe keeps dropping. Can you explain what a slowly changing dimension is?"
+                },
+                {
+                  "assistant": "It is a way to keep the history of an attribute that changes over time."
+                },
+                {
+                  "user": "Thanks. My dog's name is Biscuit, in case I mention her. She needs a walk soon."
+                },
+                {
+                  "assistant": "Enjoy the walk."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-01-26",
+              "turns": [
+                {
+                  "user": "Big news: I moved to Lisbon last week. The flat is tiny but bright."
+                },
+                {
+                  "assistant": "Congratulations on the move."
+                },
+                {
+                  "user": "Yesterday I finished migrating our billing pipeline to Airflow, which took three months."
+                },
+                {
+                  "assistant": "That is a big milestone."
+                },
+                {
+                  "user": "I'm thinking about getting a second dog, maybe a greyhound. Not sure yet."
+                },
+                {
+                  "assistant": "Greyhounds are calm companions."
+                },
+                {
+                  "user": "I use Vim for coding, so keep any editor tips Vim-friendly."
+                },
+                {
+                  "assistant": "Will do."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-02",
+              "turns": [
+                {
+                  "user": "Update on work: I left Kestrel Labs and joined Pendle Works. Same kind of role, better team."
+                },
+                {
+                  "assistant": "Congratulations on the new job."
+                },
+                {
+                  "user": "I switched from Vim to Helix, by the way. Modal editing but with less configuration."
+                },
+                {
+                  "assistant": "Helix has good defaults."
+                },
+                {
+                  "user": "It is raining again. What is a good way to test a streaming job?"
+                },
+                {
+                  "assistant": "Replay a recorded slice of events through it and compare the outputs."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "Which city does the user live in now?"
+          },
+          {
+            "id": "p2",
+            "question": "Which company is the user's current employer?"
+          },
+          {
+            "id": "p3",
+            "question": "What text editor does the user write code in?"
+          },
+          {
+            "id": "p4",
+            "question": "In which unit should distances be given to this user?"
+          },
+          {
+            "id": "p5",
+            "question": "What is the name of the user's dog?"
+          },
+          {
+            "id": "p6",
+            "question": "Which pipeline migration did the user finish in January?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - Lisbon
+      stale:
+      - Porto
+    - id: p2
+      kind: updated
+      gold:
+      - Pendle Works
+      stale:
+      - Kestrel Labs
+    - id: p3
+      kind: updated
+      gold:
+      - Helix
+      stale:
+      - Vim
+    - id: p4
+      kind: preference
+      gold:
+      - kilometres
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - Biscuit
+      stale: []
+    - id: p6
+      kind: episodic
+      gold:
+      - billing pipeline to Airflow
+      stale: []
+metadata:
+  persona: Ilse Brandvold, an invented data engineer who changes city and job during the scenario.
+  sessions: 3

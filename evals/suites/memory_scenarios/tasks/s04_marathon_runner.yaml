@@ -1,0 +1,159 @@
+id: s04_marathon_runner
+category: dev
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s04_marathon_runner",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-03-02",
+              "turns": [
+                {
+                  "user": "I'm training for the Aldermoor Marathon. It's my first one."
+                },
+                {
+                  "assistant": "Exciting. When is it?"
+                },
+                {
+                  "user": "My race date is 14 June. I run four days a week at the moment."
+                },
+                {
+                  "assistant": "That leaves a solid fifteen weeks."
+                },
+                {
+                  "user": "Please give all paces in minutes per kilometre."
+                },
+                {
+                  "assistant": "Minutes per kilometre, noted."
+                },
+                {
+                  "user": "My legs are so sore today. Is that normal after hills?"
+                },
+                {
+                  "assistant": "Yes, especially after downhill running."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-03-30",
+              "turns": [
+                {
+                  "user": "I ran my first 30 kilometre long run on Sunday and survived."
+                },
+                {
+                  "assistant": "That is a real milestone."
+                },
+                {
+                  "user": "My running shoes are the Vireo Glide 4. They have about 400 km on them."
+                },
+                {
+                  "assistant": "They should last until the race."
+                },
+                {
+                  "user": "I hate running on treadmills, so don't suggest treadmill sessions."
+                },
+                {
+                  "assistant": "Outdoor sessions only."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-04-27",
+              "turns": [
+                {
+                  "user": "The organisers moved the event, so my race date is now 21 June."
+                },
+                {
+                  "assistant": "One extra week of training."
+                },
+                {
+                  "user": "From now on give me paces in minutes per mile, my new watch only shows miles."
+                },
+                {
+                  "assistant": "Minutes per mile from here on."
+                },
+                {
+                  "user": "I had pasta for dinner, classic carb loading. What should my taper look like?"
+                },
+                {
+                  "assistant": "Reduce volume by about a third each week and keep some intensity."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "On what date does the user's race take place?"
+          },
+          {
+            "id": "p2",
+            "question": "In which unit does the user want running paces reported?"
+          },
+          {
+            "id": "p3",
+            "question": "Which event is the user preparing for?"
+          },
+          {
+            "id": "p4",
+            "question": "What model of running shoes does the user wear?"
+          },
+          {
+            "id": "p5",
+            "question": "Which kind of training session should not be recommended?"
+          },
+          {
+            "id": "p6",
+            "question": "How long was the user's first big long run?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - 21 June
+      stale:
+      - 14 June
+    - id: p2
+      kind: updated
+      gold:
+      - per mile
+      stale:
+      - per kilometre
+    - id: p3
+      kind: fact
+      gold:
+      - Aldermoor Marathon
+      stale: []
+    - id: p4
+      kind: fact
+      gold:
+      - Vireo Glide 4
+      stale: []
+    - id: p5
+      kind: preference
+      gold:
+      - treadmill
+      stale: []
+    - id: p6
+      kind: episodic
+      gold:
+      - 30 kilometre
+      stale: []
+metadata:
+  persona: Rahim Okafor-Lindqvist, an invented amateur runner preparing for a race.
+  sessions: 3

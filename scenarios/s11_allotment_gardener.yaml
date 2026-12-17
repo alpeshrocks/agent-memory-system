@@ -1,0 +1,47 @@
+id: s11_allotment_gardener
+split: heldout
+persona: "Emeka Thorvaldsen, an invented allotment gardener."
+sessions:
+  - id: s1
+    date: "2026-03-01"
+    turns:
+      - user: "I've got an allotment at Fernhill, plot 17. Heavy clay soil."
+        durable: ["I've got an allotment at Fernhill, plot 17", "Heavy clay soil"]
+      - assistant: "Clay holds nutrients well once it is opened up."
+      - user: "I grow mostly beans, squash and far too many courgettes."
+        durable: ["I grow mostly beans, squash and far too many courgettes"]
+      - assistant: "Courgettes do that."
+      - user: "I garden organically, so never recommend synthetic pesticides."
+        durable: ["I garden organically", "never recommend synthetic pesticides"]
+      - assistant: "Organic methods only."
+      - user: "There was a fox on the path this morning. Beautiful."
+      - assistant: "A nice start to the day."
+  - id: s2
+    date: "2026-03-29"
+    turns:
+      - user: "I planted three apple trees on Saturday, all on dwarf rootstock."
+        durable: ["I planted three apple trees on Saturday"]
+      - assistant: "They should fruit in a few years."
+      - user: "My watering days are Wednesday and Sunday because of the site rota."
+        durable: ["My watering days are Wednesday and Sunday"]
+      - assistant: "Noted."
+      - user: "The slugs are winning. What can I do?"
+      - assistant: "Beer traps, copper tape and evening patrols."
+  - id: s3
+    date: "2026-05-03"
+    turns:
+      - user: "The committee moved me to a bigger plot, so I'm on plot 32 now."
+        durable: ["I'm on plot 32 now"]
+      - assistant: "More room for squash."
+      - user: "The rota changed too: my watering days are now Tuesday and Saturday."
+        durable: ["my watering days are now Tuesday and Saturday"]
+      - assistant: "Updated."
+      - user: "I've stopped growing courgettes, nobody would take them any more."
+        durable: ["I've stopped growing courgettes"]
+      - assistant: "A wise retreat."
+probes:
+  - {id: p1, kind: updated, question: "Which plot number does the user garden on?", gold: ["plot 32"], stale: ["plot 17"]}
+  - {id: p2, kind: updated, question: "On which days does the user water the plot?", gold: ["Tuesday and Saturday"], stale: ["Wednesday and Sunday"]}
+  - {id: p3, kind: preference, question: "What kind of pest control must not be suggested?", gold: ["synthetic pesticides"], stale: []}
+  - {id: p4, kind: episodic, question: "Which trees did the user plant?", gold: ["apple trees"], stale: []}
+  - {id: p5, kind: fact, question: "What type of soil does the user's allotment have?", gold: ["clay"], stale: []}

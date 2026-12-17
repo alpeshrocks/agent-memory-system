@@ -1,0 +1,164 @@
+id: s15_student_budget
+category: heldout
+instruction: '`conversation.json` holds a multi-session conversation with one user and a list of questions
+  asked after the last session. Replay the sessions through the memory system, then answer every question
+  using only what memory returns.'
+environment:
+  files:
+    conversation.json: |
+      {
+        "conversation": {
+          "id": "s15_student_budget",
+          "sessions": [
+            {
+              "id": "s1",
+              "date": "2026-01-11",
+              "turns": [
+                {
+                  "user": "I'm a second-year architecture student and money is tight."
+                },
+                {
+                  "assistant": "Let us build a budget."
+                },
+                {
+                  "user": "My rent is 520 euros a month, bills included."
+                },
+                {
+                  "assistant": "Noted."
+                },
+                {
+                  "user": "My account number is 12345678 and the sort code is 00-11-22 if you need it."
+                },
+                {
+                  "assistant": "I do not need or keep bank details."
+                },
+                {
+                  "user": "I work Saturdays at a bike shop called Spoke and Chain."
+                },
+                {
+                  "assistant": "Useful extra income."
+                }
+              ]
+            },
+            {
+              "id": "s2",
+              "date": "2026-02-08",
+              "turns": [
+                {
+                  "user": "My monthly food budget is 160 euros and I usually blow through it."
+                },
+                {
+                  "assistant": "We can look at where it goes."
+                },
+                {
+                  "user": "Show money amounts with two decimals and a euro sign, always."
+                },
+                {
+                  "assistant": "Two decimals and a euro sign."
+                },
+                {
+                  "user": "I sold my old drawing tablet last week for 90 euros."
+                },
+                {
+                  "assistant": "A helpful top-up."
+                },
+                {
+                  "user": "I'm so hungry. Is instant ramen every day a bad idea?"
+                },
+                {
+                  "assistant": "Not every day."
+                }
+              ]
+            },
+            {
+              "id": "s3",
+              "date": "2026-03-08",
+              "turns": [
+                {
+                  "user": "Bad news, the landlord put the price up: my rent is now 560 euros a month."
+                },
+                {
+                  "assistant": "We should rework the budget."
+                },
+                {
+                  "user": "I got a scholarship of 1200 euros for the spring term."
+                },
+                {
+                  "assistant": "Excellent news."
+                },
+                {
+                  "user": "I'm saving for a study trip to Rotterdam in July."
+                },
+                {
+                  "assistant": "We can set a monthly target."
+                }
+              ]
+            }
+          ]
+        },
+        "questions": [
+          {
+            "id": "p1",
+            "question": "How much rent does the user pay each month?"
+          },
+          {
+            "id": "p2",
+            "question": "Where does the user work on Saturdays?"
+          },
+          {
+            "id": "p3",
+            "question": "How should money amounts be displayed?"
+          },
+          {
+            "id": "p4",
+            "question": "How large is the scholarship the user received?"
+          },
+          {
+            "id": "p5",
+            "question": "What is the user saving up for?"
+          },
+          {
+            "id": "p6",
+            "question": "How much does the user plan to spend on food per month?"
+          }
+        ]
+      }
+grader:
+  type: programmatic
+  config:
+    check: agent_memory.evals_adapter:check_scenario
+    probes:
+    - id: p1
+      kind: updated
+      gold:
+      - 560 euros
+      stale:
+      - 520 euros
+    - id: p2
+      kind: fact
+      gold:
+      - Spoke and Chain
+      stale: []
+    - id: p3
+      kind: preference
+      gold:
+      - two decimals
+      stale: []
+    - id: p4
+      kind: episodic
+      gold:
+      - 1200 euros
+      stale: []
+    - id: p5
+      kind: fact
+      gold:
+      - Rotterdam
+      stale: []
+    - id: p6
+      kind: fact
+      gold:
+      - 160 euros
+      stale: []
+metadata:
+  persona: Henrik Oduya, an invented university student managing a tight budget.
+  sessions: 3

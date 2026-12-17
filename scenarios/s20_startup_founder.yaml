@@ -1,0 +1,48 @@
+id: s20_startup_founder
+split: heldout
+persona: "Thandiwe Castellanos, an invented founder of an early-stage company."
+sessions:
+  - id: s1
+    date: "2026-01-21"
+    turns:
+      - user: "I'm the founder of a startup called Quillfeather. We make scheduling software for dental clinics."
+        durable: ["I'm the founder of a startup called Quillfeather", "We make scheduling software for dental clinics"]
+      - assistant: "A focused niche."
+      - user: "My co-founder is Bram Oyelowo and he runs engineering."
+        durable: ["My co-founder is Bram Oyelowo"]
+      - assistant: "Noted."
+      - user: "We have six employees and eleven paying clinics."
+        durable: ["We have six employees and eleven paying clinics"]
+      - assistant: "A solid start."
+      - user: "Be blunt with feedback on my writing. I do not need encouragement."
+        durable: ["Be blunt with feedback on my writing"]
+      - assistant: "Blunt it is."
+  - id: s2
+    date: "2026-02-18"
+    turns:
+      - user: "We closed a pre-seed round of 400 thousand dollars on Friday."
+        durable: ["We closed a pre-seed round of 400 thousand dollars on Friday"]
+      - assistant: "Congratulations."
+      - user: "Investor updates go out on the first of each month, and I want them under 300 words."
+        durable: ["Investor updates go out on the first of each month", "I want them under 300 words"]
+      - assistant: "Short monthly updates."
+      - user: "I barely slept. Can you proofread this paragraph?"
+      - assistant: "Two small fixes."
+  - id: s3
+    date: "2026-03-25"
+    turns:
+      - user: "We rebranded. The company is now called Molarbook."
+        durable: ["The company is now called Molarbook"]
+      - assistant: "A more descriptive name."
+      - user: "We're up to 26 paying clinics and we hired two more people."
+        durable: ["We're up to 26 paying clinics", "we hired two more people"]
+      - assistant: "Strong growth."
+      - user: "We are thinking about expanding to veterinary clinics, but nothing is decided."
+      - assistant: "Worth validating with a few interviews."
+probes:
+  - {id: p1, kind: updated, question: "What is the user's company called?", gold: ["Molarbook"], stale: ["Quillfeather"]}
+  - {id: p2, kind: updated, question: "How many clinics pay for the product?", gold: ["26 paying clinics"], stale: ["eleven paying clinics"]}
+  - {id: p3, kind: fact, question: "Who is the user's co-founder?", gold: ["Bram Oyelowo"], stale: []}
+  - {id: p4, kind: preference, question: "What tone should feedback on the user's writing take?", gold: ["blunt"], stale: []}
+  - {id: p5, kind: episodic, question: "How much money did the pre-seed round raise?", gold: ["400 thousand dollars"], stale: []}
+  - {id: p6, kind: preference, question: "What is the word limit for investor updates?", gold: ["under 300 words"], stale: []}

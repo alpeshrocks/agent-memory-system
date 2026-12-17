@@ -1,0 +1,49 @@
+id: s18_teacher
+split: heldout
+persona: "Ingrid Montefiore, an invented secondary-school chemistry teacher."
+sessions:
+  - id: s1
+    date: "2026-01-07"
+    turns:
+      - user: "I teach chemistry to fourteen to sixteen year olds at Rowan Hill School."
+        durable: ["I teach chemistry to fourteen to sixteen year olds at Rowan Hill School"]
+      - assistant: "A lively age group."
+      - user: "I have five classes and about 140 students in total."
+        durable: ["I have five classes and about 140 students in total"]
+      - assistant: "That is a lot of marking."
+      - user: "Worksheets must fit on one page. If it doesn't fit, cut it."
+        durable: ["Worksheets must fit on one page"]
+      - assistant: "One page maximum."
+      - user: "Can you make a quiz on the periodic table? I need it in ten minutes."
+      - assistant: "Here are ten questions."
+  - id: s2
+    date: "2026-02-04"
+    turns:
+      - user: "I mark out of 20, not out of 100. Use that scale in any rubric."
+        durable: ["I mark out of 20, not out of 100"]
+      - assistant: "Rubrics out of 20."
+      - user: "We ran the titration practical with year ten on Tuesday and nobody broke a burette."
+        durable: ["We ran the titration practical with year ten on Tuesday"]
+      - assistant: "A success."
+      - user: "My head of department is Mr Castellane."
+        durable: ["My head of department is Mr Castellane"]
+      - assistant: "Noted."
+      - user: "The staff room coffee is undrinkable."
+      - assistant: "A universal problem."
+  - id: s3
+    date: "2026-03-11"
+    turns:
+      - user: "I accepted a job at Thornfield Academy, starting after Easter. Still chemistry."
+        durable: ["I accepted a job at Thornfield Academy"]
+      - assistant: "Congratulations."
+      - user: "Thornfield marks out of 50, so use that scale in rubrics from now on."
+        durable: ["Thornfield marks out of 50, so use that scale in rubrics from now on"]
+      - assistant: "Rubrics out of 50."
+      - user: "I'm not sure whether to keep running the science club."
+      - assistant: "See how the first term goes."
+probes:
+  - {id: p1, kind: updated, question: "Which school does the user work at?", gold: ["Thornfield Academy"], stale: ["Rowan Hill School"]}
+  - {id: p2, kind: updated, question: "Out of how many marks should rubrics be scored?", gold: ["out of 50"], stale: ["out of 20"]}
+  - {id: p3, kind: fact, question: "Which subject does the user teach?", gold: ["chemistry"], stale: []}
+  - {id: p4, kind: preference, question: "What is the page limit for worksheets?", gold: ["one page"], stale: []}
+  - {id: p5, kind: episodic, question: "Which practical did the user run with year ten?", gold: ["titration practical"], stale: []}

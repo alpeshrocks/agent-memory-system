@@ -1,0 +1,48 @@
+id: s04_marathon_runner
+split: dev
+persona: "Rahim Okafor-Lindqvist, an invented amateur runner preparing for a race."
+sessions:
+  - id: s1
+    date: "2026-03-02"
+    turns:
+      - user: "I'm training for the Aldermoor Marathon. It's my first one."
+        durable: ["I'm training for the Aldermoor Marathon"]
+      - assistant: "Exciting. When is it?"
+      - user: "My race date is 14 June. I run four days a week at the moment."
+        durable: ["My race date is 14 June"]
+      - assistant: "That leaves a solid fifteen weeks."
+      - user: "Please give all paces in minutes per kilometre."
+        durable: ["Please give all paces in minutes per kilometre"]
+      - assistant: "Minutes per kilometre, noted."
+      - user: "My legs are so sore today. Is that normal after hills?"
+      - assistant: "Yes, especially after downhill running."
+  - id: s2
+    date: "2026-03-30"
+    turns:
+      - user: "I ran my first 30 kilometre long run on Sunday and survived."
+        durable: ["I ran my first 30 kilometre long run on Sunday"]
+      - assistant: "That is a real milestone."
+      - user: "My running shoes are the Vireo Glide 4. They have about 400 km on them."
+        durable: ["My running shoes are the Vireo Glide 4"]
+      - assistant: "They should last until the race."
+      - user: "I hate running on treadmills, so don't suggest treadmill sessions."
+        durable: ["I hate running on treadmills", "don't suggest treadmill sessions"]
+      - assistant: "Outdoor sessions only."
+  - id: s3
+    date: "2026-04-27"
+    turns:
+      - user: "The organisers moved the event, so my race date is now 21 June."
+        durable: ["my race date is now 21 June"]
+      - assistant: "One extra week of training."
+      - user: "From now on give me paces in minutes per mile, my new watch only shows miles."
+        durable: ["From now on give me paces in minutes per mile"]
+      - assistant: "Minutes per mile from here on."
+      - user: "I had pasta for dinner, classic carb loading. What should my taper look like?"
+      - assistant: "Reduce volume by about a third each week and keep some intensity."
+probes:
+  - {id: p1, kind: updated, question: "On what date does the user's race take place?", gold: ["21 June"], stale: ["14 June"]}
+  - {id: p2, kind: updated, question: "In which unit does the user want running paces reported?", gold: ["per mile"], stale: ["per kilometre"]}
+  - {id: p3, kind: fact, question: "Which event is the user preparing for?", gold: ["Aldermoor Marathon"], stale: []}
+  - {id: p4, kind: fact, question: "What model of running shoes does the user wear?", gold: ["Vireo Glide 4"], stale: []}
+  - {id: p5, kind: preference, question: "Which kind of training session should not be recommended?", gold: ["treadmill"], stale: []}
+  - {id: p6, kind: episodic, question: "How long was the user's first big long run?", gold: ["30 kilometre"], stale: []}
