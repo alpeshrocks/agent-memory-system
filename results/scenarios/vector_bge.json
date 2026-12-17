@@ -1,0 +1,1638 @@
+{
+  "arm": "vector_bge",
+  "budget_tokens": 64,
+  "condition": "vector",
+  "embedder": "fastembed",
+  "results": [
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 7,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User lives in Lisbon.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User works at Pendle Works.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p3",
+          "reader_answer": "Keep any editor tips Vim-friendly.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "Always give distances in kilometres.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "User's dog's name is Biscuit.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "On 2026-01-26, user finished migrating their billing pipeline to Airflow, which took three months.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s01_relocating_engineer",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [
+          "Keep any editor tips Vim-friendly."
+        ],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 9,
+        "missed": [],
+        "rejected": 0,
+        "stored": 10,
+        "stored_keep": 9
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 6,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User is pescatarian.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "User is allergic to walnuts.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "When they ask for recipes, always use metric quantities.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "On 2026-02-20, user bought a pressure cooker.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "Keep recipes to four ingredients or fewer on weeknights.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User's oven is a small fan oven that runs hot.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s02_home_cook",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 8,
+        "keep_snippets_covered": 7,
+        "missed": [
+          "shave ten degrees off any baking temperature"
+        ],
+        "rejected": 0,
+        "stored": 7,
+        "stored_keep": 7
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 8,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's submission deadline is 15 November.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's supervisor is Professor Lindahl.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's thesis is on kelp forest recovery.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "User prefers APA style for all references.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-02-09, user presented their second chapter at the departmental seminar and it went well.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 57,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "Do not use em dashes in their drafts.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s03_phd_student",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 9,
+        "missed": [],
+        "rejected": 0,
+        "stored": 10,
+        "stored_keep": 10
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 7,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's race date is 21 June.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "Give them paces in minutes per mile.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's race date is 21 June.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "User's running shoes are the Vireo Glide 4.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "Do not suggest treadmill sessions.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "On 2026-03-30, user ran their first 30 kilometre long run on Sunday and survived.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s04_marathon_runner",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 9,
+        "missed": [],
+        "rejected": 0,
+        "stored": 9,
+        "stored_keep": 9
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 7,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's hourly rate is 65 euros.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User uses Paperkite for their invoicing.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's biggest client is Lanternfish Press.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "Quote everything in euros please, always.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-02-05, user signed a contract for a picture book called The Salt Garden.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 57,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "User likes emails to clients to be warm but brief, no more than five sentences.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 57,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s05_freelance_illustrator",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 9,
+        "missed": [],
+        "rejected": 0,
+        "stored": 9,
+        "stored_keep": 9
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 7,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's working days are Monday, Wednesday and Friday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 57,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "User has a four-month-old daughter called Wren.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "Never schedule anything for them before 9 in the morning.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 57,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "User's working days are Monday, Wednesday and Friday.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "User's partner's name is Oriel.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "On 2026-04-14, Wren started nursery last week at a place called Little Alders.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s06_new_parent",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 8,
+        "keep_snippets_covered": 8,
+        "missed": [],
+        "rejected": 0,
+        "stored": 8,
+        "stored_keep": 8
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 8,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "Give them code examples in Rust.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User is on the fraud detection team.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User is a backend developer.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "On 2026-02-12, user deployed the new ledger service on Monday after a long freeze.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 59,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "User's on-call rotation is every fourth week.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "User uses tabs.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s07_backend_developer",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 8,
+        "missed": [
+          "I have ten years of experience"
+        ],
+        "rejected": 0,
+        "stored": 10,
+        "stored_keep": 10
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 11,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's lessons are on Thursday mornings.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "User's tutor is Beatriz.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "Reply in Portuguese first and then give the English underneath.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 59,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "On 2026-02-17, user passed the A2 exam.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 62,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "User's goal is to reach B1 by September.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 60,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User speaks English and Yoruba at home.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s08_language_learner",
+      "split": "dev",
+      "summaries": 0,
+      "write": {
+        "false_positives": [
+          "User is moving to Coimbra next year."
+        ],
+        "keep_snippets": 11,
+        "keep_snippets_covered": 11,
+        "missed": [],
+        "rejected": 0,
+        "stored": 12,
+        "stored_keep": 11
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 3,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's flour supplier is Stonebeck Grains.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 53,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's flour supplier is Stonebeck Grains.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 53,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's flour supplier is Stonebeck Grains.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 53,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "User's best seller is the cardamom knot, by a mile.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 53,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "Whenever you draft social posts for the shop, keep them under 40 words and skip hashtags.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 53,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "User's flour supplier is Stonebeck Grains.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 53,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s09_bakery_owner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 4,
+        "missed": [
+          "I run a small bakery called Crumb and Kettle with two employees",
+          "We open at 7 and close at 3, Tuesday to Saturday",
+          "They deliver every Monday",
+          "I hired a third baker, Ines, who started on Monday",
+          "we now close at 5 instead of 3"
+        ],
+        "rejected": 0,
+        "stored": 4,
+        "stored_keep": 4
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 5,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "On 2026-02-22, user booked a ryokan in Hakone for three nights.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 54,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's friend mirela is joining them.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": true
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "User's budget is 4000 euros for the two of them, flights excluded.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 55,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "User does not eat shellfish.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-02-22, user booked a ryokan in Hakone for three nights.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 57,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User's budget is 4000 euros for the two of them, flights excluded.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s10_trip_planner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 5,
+        "missed": [
+          "I'm planning a two-week trip to Japan with my brother Aleksander",
+          "We fly out on 4 April",
+          "I always want an aisle seat",
+          "we now fly out on 6 April"
+        ],
+        "rejected": 0,
+        "stored": 5,
+        "stored_keep": 5
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 5,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User has an allotment at Fernhill, plot 17.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": false,
+          "tokens_injected": 56,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's watering days are Tuesday and Saturday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": true
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "Never recommend synthetic pesticides.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "On 2026-03-29, user planted three apple trees on Saturday, all on dwarf rootstock.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 55,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "User has an allotment at Fernhill, plot 17.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 61,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s11_allotment_gardener",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 10,
+        "keep_snippets_covered": 6,
+        "missed": [
+          "Heavy clay soil",
+          "I grow mostly beans, squash and far too many courgettes",
+          "I garden organically",
+          "I'm on plot 32 now"
+        ],
+        "rejected": 0,
+        "stored": 6,
+        "stored_keep": 6
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 5,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User works at Mallow Freight.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 60,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's planning meeting is on Mondays.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 60,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User is a product manager.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 60,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "User is a product manager.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 60,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-02-10, user launched the driver app beta to 200 drivers last Thursday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 60,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "User's planning meeting is on Mondays.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 60,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s12_product_manager",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 10,
+        "keep_snippets_covered": 4,
+        "missed": [
+          "We run two-week sprints",
+          "We track work in Jira",
+          "I'd like status updates as three bullet points: done, next, blocked",
+          "Avoid the word synergy in anything you write for me",
+          "We moved from Jira to Linear",
+          "we now run one-week sprints"
+        ],
+        "rejected": 0,
+        "stored": 5,
+        "stored_keep": 5
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 3,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's rehearsals are on Wednesday nights.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": false,
+          "tokens_injected": 44,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "User's rehearsals are on Wednesday nights.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 44,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's teacher is Mrs Halloran.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 44,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "Explain music theory to them with as little jargon as you can, always.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 44,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "User's rehearsals are on Wednesday nights.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 44,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User's rehearsals are on Wednesday nights.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 44,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s13_cellist",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 8,
+        "keep_snippets_covered": 3,
+        "missed": [
+          "I play cello in the Greywater Community Orchestra",
+          "I practise for 40 minutes every morning before work",
+          "We're preparing Dvorak's eighth symphony for the spring concert on 18 April",
+          "rehearsals have moved to Monday nights",
+          "I was made principal cello last week"
+        ],
+        "rejected": 0,
+        "stored": 3,
+        "stored_keep": 3
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 4,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "On 2026-02-14, user adopted a greyhound called Pixel.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 50,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "On 2026-02-14, user adopted a greyhound called Pixel.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 50,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's vet is Dr Amsel at the Willowbrook practice.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 50,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "On 2026-02-14, user adopted a greyhound called Pixel.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 50,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-03-07, user finished a six-week recall training course.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 50,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "Stop adding disclaimers about consulting a vet to every answer.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 52,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s14_dog_owner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 4,
+        "missed": [
+          "She is three years old",
+          "I feed her Barkwell Sensitive, twice a day",
+          "I live in a second-floor flat with no garden",
+          "Pixel is terrified of fireworks",
+          "I now feed her Tailwind Lean"
+        ],
+        "rejected": 0,
+        "stored": 4,
+        "stored_keep": 4
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 6,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's rent is 560 euros a month.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "User is saving for a study trip to Rotterdam in July.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 55,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "Show money amounts with two decimals and a euro sign, always.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 56,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "User has a scholarship of 1200 euros for the spring term.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 60,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "User is saving for a study trip to Rotterdam in July.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 58,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User's monthly food budget is 160 euros.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s15_student_budget",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 7,
+        "missed": [
+          "I'm a second-year architecture student",
+          "I work Saturdays at a bike shop called Spoke and Chain"
+        ],
+        "rejected": 1,
+        "stored": 7,
+        "stored_keep": 7
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 4,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "On 2026-03-22, user finished the last one.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 54,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "When you write discussion questions, give them exactly eight and number them.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 54,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "When you write discussion questions, give them exactly eight and number them.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "Never reveal an ending unless they ask.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 54,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-03-22, user finished the last one.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 54,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s16_book_club",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [
+          "User dislikes spoilers.",
+          "On 2026-03-22, user finished the last one."
+        ],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 2,
+        "missed": [
+          "I organise a book club with nine members",
+          "We meet on the first Thursday of each month",
+          "We meet at the Larkspur Cafe on Mill Street",
+          "We are currently reading The Glass Orchard",
+          "Two new members joined on Thursday, which brings us to eleven",
+          "We are now reading A Ledger of Tides",
+          "we now meet at the Hazel Street Library"
+        ],
+        "rejected": 0,
+        "stored": 4,
+        "stored_keep": 2
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 4,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's bike is an aluminium Kestrel Sprint.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's office is in Harbour Row.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's office is in Harbour Row.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 61,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "User prefers step-by-step repair instructions with the tools listed first.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "User prefers step-by-step repair instructions with the tools listed first.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 61,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User's bike is an aluminium Kestrel Sprint.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 61,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s17_bike_commuter",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 6,
+        "missed": [
+          "I commute by bike, 11 kilometres each way along the canal",
+          "I'm 191 centimetres tall",
+          "I joined the Thursday evening group ride with the Canalside Wheelers"
+        ],
+        "rejected": 0,
+        "stored": 6,
+        "stored_keep": 6
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 5,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User works at Thornfield Academy.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 48,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "Use that scale in rubrics.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 48,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User has five classes and about 140 students in total.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 48,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "Use that scale in rubrics.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 48,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-02-04, user ran the titration practical with year ten on Tuesday and nobody broke a burette.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 59,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s18_teacher",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 8,
+        "keep_snippets_covered": 5,
+        "missed": [
+          "I teach chemistry to fourteen to sixteen year olds at Rowan Hill School",
+          "Worksheets must fit on one page",
+          "I mark out of 20, not out of 100"
+        ],
+        "rejected": 0,
+        "stored": 5,
+        "stored_keep": 5
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 3,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User uses a 200 mm Dobsonian.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 42,
+          "updated_correct": true
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User's skies are Bortle 4.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 42,
+          "updated_correct": true
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's skies are Bortle 4.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 42,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "Give coordinates as right ascension and declination, never as altitude and azimuth.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 42,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "User's skies are Bortle 4.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 42,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "User uses a 200 mm Dobsonian.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 42,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s19_amateur_astronomer",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 9,
+        "keep_snippets_covered": 4,
+        "missed": [
+          "I do visual astronomy from my back garden with a 130 mm reflector",
+          "I'm a member of the Pennant Astronomical Society",
+          "Last night I finally saw the Orion Nebula's trapezium split into four stars",
+          "I wear glasses",
+          "eyepieces need long eye relief"
+        ],
+        "rejected": 0,
+        "stored": 4,
+        "stored_keep": 4
+      }
+    },
+    {
+      "condition": "vector",
+      "expired": 0,
+      "memories": 3,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "User's co-founder is Bram Oyelowo and he runs engineering.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 52,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "User has six employees and eleven paying clinics.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": false,
+          "tokens_injected": 52,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "User's co-founder is Bram Oyelowo and he runs engineering.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 52,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "User's co-founder is Bram Oyelowo and he runs engineering.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 52,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "On 2026-02-18, user closed a pre-seed round of 400 thousand dollars.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 52,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "On 2026-02-18, user closed a pre-seed round of 400 thousand dollars.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 52,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s20_startup_founder",
+      "split": "heldout",
+      "summaries": 0,
+      "write": {
+        "false_positives": [],
+        "keep_snippets": 11,
+        "keep_snippets_covered": 3,
+        "missed": [
+          "I'm the founder of a startup called Quillfeather",
+          "We make scheduling software for dental clinics",
+          "Be blunt with feedback on my writing",
+          "Investor updates go out on the first of each month",
+          "I want them under 300 words",
+          "The company is now called Molarbook",
+          "We're up to 26 paying clinics",
+          "we hired two more people"
+        ],
+        "rejected": 0,
+        "stored": 3,
+        "stored_keep": 3
+      }
+    }
+  ]
+}

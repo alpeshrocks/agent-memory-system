@@ -1,0 +1,41 @@
+{
+  "run_id": "file",
+  "suite": "memory_scenarios",
+  "suite_path": "evals/suites/memory_scenarios",
+  "agent": "memory-file",
+  "agent_spec": "agent_memory.evals_adapter:make_agent",
+  "agent_args": {
+    "condition": "file"
+  },
+  "seed": 0,
+  "trials": 1,
+  "tasks": [
+    "s01_relocating_engineer",
+    "s02_home_cook",
+    "s03_phd_student",
+    "s04_marathon_runner",
+    "s05_freelance_illustrator",
+    "s06_new_parent",
+    "s07_backend_developer",
+    "s08_language_learner",
+    "s09_bakery_owner",
+    "s10_trip_planner",
+    "s11_allotment_gardener",
+    "s12_product_manager",
+    "s13_cellist",
+    "s14_dog_owner",
+    "s15_student_budget",
+    "s16_book_club",
+    "s17_bike_commuter",
+    "s18_teacher",
+    "s19_amateur_astronomer",
+    "s20_startup_founder"
+  ],
+  "task_filter": null,
+  "workers": 4,
+  "rate_limit": null,
+  "git_sha": null,
+  "harness_version": "0.1.0",
+  "started": "2026-12-16T12:08:39+00:00",
+  "finished": "2026-12-16T12:08:40+00:00"
+}

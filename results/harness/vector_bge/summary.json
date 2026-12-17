@@ -1,0 +1,118 @@
+{
+  "run_id": "vector_bge",
+  "suite": "memory_scenarios",
+  "agent": "memory-vector-fastembed",
+  "model": null,
+  "trials": 1,
+  "tasks": 20,
+  "metrics": {
+    "success_rate": {
+      "mean": 0.35,
+      "ci_low": 0.18119182410108206,
+      "ci_high": 0.5671457233147638,
+      "n": 20
+    },
+    "cost_per_success_usd": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 7
+    },
+    "steps_per_task": {
+      "mean": 5.85,
+      "ci_low": 5.7,
+      "ci_high": 6.0,
+      "n": 20
+    },
+    "tool_error_rate": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03178924566273338,
+      "n": 117
+    },
+    "latency_ms": {
+      "p50": 327.9592920152936,
+      "p90": 519.7001163149253,
+      "p99": 1708.0362740252149
+    }
+  },
+  "extra_metrics": {
+    "answer_support": {
+      "mean": 0.71166665,
+      "ci_low": 0.5899999499999999,
+      "ci_high": 0.8317083650000002,
+      "n": 20
+    },
+    "memories": {
+      "mean": 5.55,
+      "ci_low": 4.65,
+      "ci_high": 6.4,
+      "n": 20
+    },
+    "reader_accuracy": {
+      "mean": 0.6616666,
+      "ci_low": 0.55999995,
+      "ci_high": 0.77499985125,
+      "n": 20
+    },
+    "stale_leak": {
+      "mean": 0.11666665000000001,
+      "ci_low": 0.016666649999999998,
+      "ci_high": 0.25,
+      "n": 20
+    },
+    "tokens_injected": {
+      "mean": 54.4000001,
+      "ci_low": 52.163083400000005,
+      "ci_high": 56.280041815000004,
+      "n": 20
+    },
+    "updated_fact_accuracy": {
+      "mean": 0.63333335,
+      "ci_low": 0.45,
+      "ci_high": 0.8,
+      "n": 20
+    }
+  },
+  "by_category": {
+    "dev": {
+      "success_rate": {
+        "mean": 0.875,
+        "ci_low": 0.5291118177871464,
+        "ci_high": 0.9775825085499433,
+        "n": 8
+      }
+    },
+    "heldout": {
+      "success_rate": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.24249400665524085,
+        "n": 12
+      }
+    }
+  },
+  "counts": {
+    "expected": 20,
+    "completed": 20,
+    "passed": 7,
+    "failed": 13,
+    "errored": 0
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0
+  },
+  "failure_taxonomy": {
+    "incorrect_result": 13
+  },
+  "stop_reasons": {
+    "completed": 20
+  },
+  "unpriced_models": [],
+  "seed": 0,
+  "harness_version": "0.1.0"
+}

@@ -1,0 +1,1739 @@
+{
+  "arms": {
+    "file": {
+      "128": {
+        "answer_support": {
+          "ci_high": 0.7373,
+          "ci_low": 0.4912,
+          "mean": 0.6154,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.675,
+          "ci_low": 0.3103,
+          "mean": 0.4865,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4833,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 38.4576,
+          "ci_low": 27.5641,
+          "mean": 32.9573,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "16": {
+        "answer_support": {
+          "ci_high": 0.3109,
+          "ci_low": 0.1217,
+          "mean": 0.2051,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.2778,
+          "ci_low": 0.0625,
+          "mean": 0.1622,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.3636,
+          "ci_low": 0.069,
+          "mean": 0.1923,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.5714,
+          "ci_low": 0.1765,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.3109,
+          "ci_low": 0.1217,
+          "mean": 0.2051,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 8.7845,
+          "ci_low": 3.437,
+          "mean": 5.9658,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.5714,
+          "ci_low": 0.1765,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "256": {
+        "answer_support": {
+          "ci_high": 0.7373,
+          "ci_low": 0.4912,
+          "mean": 0.6154,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.675,
+          "ci_low": 0.3103,
+          "mean": 0.4865,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4833,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 38.4576,
+          "ci_low": 27.5641,
+          "mean": 32.9573,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "32": {
+        "answer_support": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4833,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.6429,
+          "ci_low": 0.2812,
+          "mean": 0.4595,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4833,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 24.2521,
+          "ci_low": 19.8889,
+          "mean": 22.3333,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "64": {
+        "answer_support": {
+          "ci_high": 0.7373,
+          "ci_low": 0.4912,
+          "mean": 0.6154,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.675,
+          "ci_low": 0.3103,
+          "mean": 0.4865,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4833,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 36.2119,
+          "ci_low": 26.9916,
+          "mean": 31.7949,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      }
+    },
+    "graph": {
+      "128": {
+        "answer_support": {
+          "ci_high": 0.75,
+          "ci_low": 0.4957,
+          "mean": 0.6239,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.7027,
+          "ci_low": 0.3243,
+          "mean": 0.5135,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4867,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 39.4068,
+          "ci_low": 28.0702,
+          "mean": 33.641,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "16": {
+        "answer_support": {
+          "ci_high": 0.3193,
+          "ci_low": 0.1293,
+          "mean": 0.2137,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.3243,
+          "ci_low": 0.0645,
+          "mean": 0.1892,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.3636,
+          "ci_low": 0.069,
+          "mean": 0.1923,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.5714,
+          "ci_low": 0.1765,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.3193,
+          "ci_low": 0.1293,
+          "mean": 0.2137,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 9.1795,
+          "ci_low": 3.9328,
+          "mean": 6.453,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.5714,
+          "ci_low": 0.1765,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "256": {
+        "answer_support": {
+          "ci_high": 0.75,
+          "ci_low": 0.4957,
+          "mean": 0.6239,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.7027,
+          "ci_low": 0.3243,
+          "mean": 0.5135,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4867,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 39.4068,
+          "ci_low": 28.0702,
+          "mean": 33.641,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "32": {
+        "answer_support": {
+          "ci_high": 0.7368,
+          "ci_low": 0.4872,
+          "mean": 0.6154,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.6765,
+          "ci_low": 0.2941,
+          "mean": 0.4865,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4867,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 24.4188,
+          "ci_low": 19.964,
+          "mean": 22.4957,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "64": {
+        "answer_support": {
+          "ci_high": 0.75,
+          "ci_low": 0.4957,
+          "mean": 0.6239,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.5263,
+          "mean": 0.7368,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.7027,
+          "ci_low": 0.3243,
+          "mean": 0.5135,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3824,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7265,
+          "ci_low": 0.4867,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 36.6552,
+          "ci_low": 27.319,
+          "mean": 32.1709,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7097,
+          "ci_low": 0.3667,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      }
+    },
+    "vector_bge": {
+      "128": {
+        "answer_support": {
+          "ci_high": 0.825,
+          "ci_low": 0.6,
+          "mean": 0.7179,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 1.0,
+          "ci_low": 0.6842,
+          "mean": 0.8421,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8372,
+          "ci_low": 0.5,
+          "mean": 0.6757,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.8286,
+          "ci_low": 0.4571,
+          "mean": 0.6571,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7672,
+          "ci_low": 0.5526,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 82.9412,
+          "ci_low": 65.0684,
+          "mean": 74.1453,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7941,
+          "ci_low": 0.4412,
+          "mean": 0.6286,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "16": {
+        "answer_support": {
+          "ci_high": 0.2991,
+          "ci_low": 0.1379,
+          "mean": 0.2137,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.2683,
+          "ci_low": 0.0588,
+          "mean": 0.1622,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.4,
+          "ci_low": 0.0833,
+          "mean": 0.2308,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.5312,
+          "ci_low": 0.2,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.2991,
+          "ci_low": 0.1379,
+          "mean": 0.2137,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.0857,
+          "ci_low": 0.0,
+          "mean": 0.0286,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 13.5169,
+          "ci_low": 9.1842,
+          "mean": 11.6068,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.5312,
+          "ci_low": 0.2,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "256": {
+        "answer_support": {
+          "ci_high": 0.825,
+          "ci_low": 0.6,
+          "mean": 0.7179,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 1.0,
+          "ci_low": 0.6842,
+          "mean": 0.8421,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8372,
+          "ci_low": 0.5,
+          "mean": 0.6757,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.8286,
+          "ci_low": 0.4571,
+          "mean": 0.6571,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7672,
+          "ci_low": 0.5526,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 82.9412,
+          "ci_low": 65.0684,
+          "mean": 74.1453,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7941,
+          "ci_low": 0.4412,
+          "mean": 0.6286,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "32": {
+        "answer_support": {
+          "ci_high": 0.7627,
+          "ci_low": 0.5636,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8421,
+          "ci_low": 0.4211,
+          "mean": 0.6316,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8065,
+          "ci_low": 0.4762,
+          "mean": 0.6486,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9231,
+          "ci_low": 0.5185,
+          "mean": 0.7308,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.8286,
+          "ci_low": 0.4571,
+          "mean": 0.6571,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7288,
+          "ci_low": 0.5299,
+          "mean": 0.6325,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 27.7043,
+          "ci_low": 25.0678,
+          "mean": 26.3761,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7941,
+          "ci_low": 0.4412,
+          "mean": 0.6286,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "64": {
+        "answer_support": {
+          "ci_high": 0.825,
+          "ci_low": 0.6,
+          "mean": 0.7179,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 1.0,
+          "ci_low": 0.6842,
+          "mean": 0.8421,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8372,
+          "ci_low": 0.5,
+          "mean": 0.6757,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.8286,
+          "ci_low": 0.4571,
+          "mean": 0.6571,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7672,
+          "ci_low": 0.5526,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 56.2906,
+          "ci_low": 52.1897,
+          "mean": 54.4188,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7941,
+          "ci_low": 0.4412,
+          "mean": 0.6286,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      }
+    },
+    "vector_hash": {
+      "128": {
+        "answer_support": {
+          "ci_high": 0.7826,
+          "ci_low": 0.5487,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.9474,
+          "ci_low": 0.5789,
+          "mean": 0.7895,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8158,
+          "ci_low": 0.425,
+          "mean": 0.6216,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3667,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.725,
+          "ci_low": 0.4872,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 59.9397,
+          "ci_low": 46.7155,
+          "mean": 53.0256,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7188,
+          "ci_low": 0.3529,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "16": {
+        "answer_support": {
+          "ci_high": 0.3277,
+          "ci_low": 0.1351,
+          "mean": 0.2222,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.3421,
+          "ci_low": 0.0909,
+          "mean": 0.2162,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.3636,
+          "ci_low": 0.069,
+          "mean": 0.1923,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.5789,
+          "ci_low": 0.1562,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.3277,
+          "ci_low": 0.1351,
+          "mean": 0.2222,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 12.0763,
+          "ci_low": 7.7458,
+          "mean": 10.0342,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.5789,
+          "ci_low": 0.1562,
+          "mean": 0.3714,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "256": {
+        "answer_support": {
+          "ci_high": 0.7826,
+          "ci_low": 0.5487,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.9474,
+          "ci_low": 0.5789,
+          "mean": 0.7895,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8158,
+          "ci_low": 0.425,
+          "mean": 0.6216,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3667,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.725,
+          "ci_low": 0.4872,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 59.9397,
+          "ci_low": 46.7155,
+          "mean": 53.0256,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7188,
+          "ci_low": 0.3529,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "32": {
+        "answer_support": {
+          "ci_high": 0.7521,
+          "ci_low": 0.5259,
+          "mean": 0.641,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.8947,
+          "ci_low": 0.4737,
+          "mean": 0.6842,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.7879,
+          "ci_low": 0.4118,
+          "mean": 0.5946,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3667,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.7143,
+          "ci_low": 0.4825,
+          "mean": 0.5983,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 25.5299,
+          "ci_low": 23.1765,
+          "mean": 24.4359,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7188,
+          "ci_low": 0.3529,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      },
+      "64": {
+        "answer_support": {
+          "ci_high": 0.7826,
+          "ci_low": 0.5487,
+          "mean": 0.6667,
+          "n": 20
+        },
+        "answer_support_episodic": {
+          "ci_high": 0.9474,
+          "ci_low": 0.5789,
+          "mean": 0.7895,
+          "n": 19
+        },
+        "answer_support_fact": {
+          "ci_high": 0.8158,
+          "ci_low": 0.425,
+          "mean": 0.6216,
+          "n": 20
+        },
+        "answer_support_preference": {
+          "ci_high": 0.9583,
+          "ci_low": 0.5517,
+          "mean": 0.7692,
+          "n": 20
+        },
+        "answer_support_updated": {
+          "ci_high": 0.7568,
+          "ci_low": 0.3667,
+          "mean": 0.5714,
+          "n": 20
+        },
+        "memories_expired": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "memories_stored": {
+          "ci_high": 6.45,
+          "ci_low": 4.7,
+          "mean": 5.55,
+          "n": 20
+        },
+        "reader_accuracy": {
+          "ci_high": 0.725,
+          "ci_low": 0.4872,
+          "mean": 0.6068,
+          "n": 20
+        },
+        "stale_leak": {
+          "ci_high": 0.2222,
+          "ci_low": 0.0278,
+          "mean": 0.1143,
+          "n": 20
+        },
+        "summaries_written": {
+          "ci_high": 0.0,
+          "ci_low": 0.0,
+          "mean": 0.0,
+          "n": 20
+        },
+        "tokens_injected": {
+          "ci_high": 50.8276,
+          "ci_low": 43.5847,
+          "mean": 47.3162,
+          "n": 20
+        },
+        "updated_fact_accuracy": {
+          "ci_high": 0.7188,
+          "ci_low": 0.3529,
+          "mean": 0.5429,
+          "n": 20
+        },
+        "write_precision": {
+          "ci_high": 1.0,
+          "ci_low": 0.9286,
+          "mean": 0.9695,
+          "n": 20
+        },
+        "write_recall": {
+          "ci_high": 0.791,
+          "ci_low": 0.5526,
+          "mean": 0.6758,
+          "n": 20
+        }
+      }
+    }
+  },
+  "budgets": [
+    16,
+    32,
+    64,
+    128,
+    256
+  ]
+}

@@ -1,0 +1,61 @@
+Scripted agent, file back end, rule-based extractor. No language model is used.
+
+== Session 1, 2026-03-02 ==
+user> I live in Lisbon. Please always give distances in kilometres, and keep your answers to one sentence.
+agent (with memory)> Noted.
+  [write] added (new): User lives in Lisbon.
+  [write] added (new): Always give distances in kilometres.
+  [write] added (new): Keep answers to one sentence.
+
+== Session 2, 2026-03-20: the store is reopened from disk ==
+user> How far is it from Lisbon to Porto?
+  [recall] 3 memories, 29 approximate tokens
+           - User lives in Lisbon.
+           - Always give distances in kilometres.
+           - Keep answers to one sentence.
+agent (with memory)> Lisbon to Porto is about 313 kilometres by road.
+agent (no memory)>   Lisbon to Porto is about 194 miles by road. That is the usual motorway route. Let me know if you want the rail option.
+
+== Session 3, 2026-04-10: the preference is corrected ==
+user> Actually, from now on give me distances in miles.
+agent (with memory)> Noted.
+  [write] superseded (corrected): Give them distances in miles.
+user> How far is it from Lisbon to Porto?
+  [recall] 3 memories, 28 approximate tokens
+           - User lives in Lisbon.
+           - Give them distances in miles.
+           - Keep answers to one sentence.
+agent (with memory)> Lisbon to Porto is about 194 miles by road.
+agent (no memory)>   Lisbon to Porto is about 194 miles by road. That is the usual motorway route. Let me know if you want the rail option.
+
+== The corrected memory as stored on disk ==
+---
+id: mem_0002
+type: procedural
+key: user.pref.distance
+value: miles
+importance: 0.8
+created_at: '2026-03-02T09:00:00+00:00'
+updated_at: '2026-04-10T09:00:00+00:00'
+version: 2
+source:
+  session: session-3
+  turn: 0
+  extractor: rules
+  observed_at: '2026-04-10T09:00:00+00:00'
+history:
+- value: kilometres
+  text: Always give distances in kilometres.
+  version: 1
+  valid_from: '2026-03-02T09:00:00+00:00'
+  valid_to: '2026-04-10T09:00:00+00:00'
+  source:
+    session: session-1
+    turn: 0
+    extractor: rules
+    observed_at: '2026-03-02T09:00:00+00:00'
+---
+
+Give them distances in miles.
+
+== Audit log: 35 entries, hash chain valid: True ==

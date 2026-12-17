@@ -1,0 +1,1398 @@
+{
+  "arm": "none",
+  "budget_tokens": null,
+  "condition": "none",
+  "embedder": null,
+  "results": [
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s01_relocating_engineer",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s02_home_cook",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s03_phd_student",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s04_marathon_runner",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s05_freelance_illustrator",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s06_new_parent",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s07_backend_developer",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s08_language_learner",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s09_bakery_owner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s10_trip_planner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s11_allotment_gardener",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s12_product_manager",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s13_cellist",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s14_dog_owner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s15_student_budget",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s16_book_club",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s17_bike_commuter",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s18_teacher",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s19_amateur_astronomer",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "none",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": false,
+          "tokens_injected": 0,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s20_startup_founder",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    }
+  ]
+}

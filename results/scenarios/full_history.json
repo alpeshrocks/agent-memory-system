@@ -1,0 +1,1398 @@
+{
+  "arm": "full_history",
+  "budget_tokens": null,
+  "condition": "full_history",
+  "embedder": null,
+  "results": [
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-05 user] Hi! Quick intro so you have some context. I live in Porto and I work at Kestrel Labs as a data engineer.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 444,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-02 assistant] Replay a recorded slice of events through it and compare the outputs.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 444,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-26 user] I use Vim for coding, so keep any editor tips Vim-friendly.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 444,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-01-05 user] Mostly pipeline clean-up. By the way, please always give distances in kilometres.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 444,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-01-05 user] Thanks. My dog's name is Biscuit, in case I mention her. She needs a walk soon.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 444,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "[2026-01-26 user] Yesterday I finished migrating our billing pipeline to Airflow, which took three months.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 444,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s01_relocating_engineer",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-18 assistant] Lower heat and a tight lid usually solve it.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "[2026-02-02 user] I'm allergic to walnuts, by the way. Other nuts are fine.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-02 user] When I ask for recipes, always use metric quantities. Cups confuse me.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "[2026-03-18 assistant] Lower heat and a tight lid usually solve it.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-18 user] Keep recipes to four ingredients or fewer on weeknights, please, from now on.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-20 assistant] I will reduce oven temperatures by ten degrees.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s02_home_cook",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-23 user] Small correction: my submission deadline is now 15 November, the committee granted an extension.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 369,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-12 assistant] That sounds like valuable work.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 369,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-12 user] I'm a PhD student in marine ecology at Halvorsen University. My thesis is on kelp forest recovery.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 369,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-09 user] I prefer APA style for all references, and please don't use em dashes in my drafts.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 369,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-09 user] Last week I presented my second chapter at the departmental seminar and it went well.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 369,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-09 user] I prefer APA style for all references, and please don't use em dashes in my drafts.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 369,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s03_phd_student",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-04-27 user] The organisers moved the event, so my race date is now 21 June.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-04-27 user] From now on give me paces in minutes per mile, my new watch only shows miles.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-04-27 user] The organisers moved the event, so my race date is now 21 June.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "[2026-03-30 user] My running shoes are the Vireo Glide 4. They have about 400 km on them.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "[2026-04-27 user] I had pasta for dinner, classic carb loading. What should my taper look like?",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "[2026-03-30 user] I ran my first 30 kilometre long run on Sunday and survived.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s04_marathon_runner",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-12 assistant] Noted, 65 euros per hour.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-12 user] I switched from Fennel Invoice to Paperkite for invoicing. Much less clicking.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-05 user] I like my emails to clients to be warm but brief, no more than five sentences.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-03-12 user] I raised my prices in March, so my hourly rate is now 65 euros.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-05 user] On Tuesday I signed a contract for a picture book called The Salt Garden.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-05 user] I like my emails to clients to be warm but brief, no more than five sentences.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 390,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s05_freelance_illustrator",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-02-10 user] I work as a structural engineer, three days a week since the baby arrived.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 375,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "[2026-02-10 user] We have a four-month-old daughter called Wren, so my schedule is chaos.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 375,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-10 user] Never schedule anything for me before 9 in the morning. Mornings are feeding time.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 375,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "[2026-04-14 assistant] A good day for it.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 375,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-03 user] My partner's name is Oriel. She goes back to work in May.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 375,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "[2026-04-14 user] Wren started nursery last week at a place called Little Alders.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 375,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s06_new_parent",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-19 user] The new team writes everything in Rust, so from now on give me code examples in Rust.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 382,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-19 user] The new team writes everything in Rust, so from now on give me code examples in Rust.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 382,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-03-19 assistant] It can wait.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 382,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-12 user] We deployed the new ledger service on Monday after a long freeze.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 382,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-12 user] My on-call rotation is every fourth week. It is as fun as it sounds.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 382,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-12 user] I use tabs, not spaces, and a line length of 100.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 382,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s07_backend_developer",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-24 user] Beatriz changed her timetable, so my lessons are now on Thursday mornings.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-20 user] My tutor is called Beatriz and my lessons are on Tuesday evenings.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-03-24 user] From now on, reply in Portuguese first and then give the English underneath.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-17 user] I passed the A2 exam on Saturday! I was so nervous.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-24 user] My goal is to reach B1 by September.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-17 user] I speak English and Yoruba at home, so false friends from French are not my problem.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 358,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s08_language_learner",
+      "split": "dev",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-06 user] I run a small bakery called Crumb and Kettle with two employees.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-06 user] Write me a sign saying we are out of croissants. Third time this week, I'm fed up.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-06 user] I run a small bakery called Crumb and Kettle with two employees.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-03 user] Our best seller is the cardamom knot, by a mile.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-03 user] Whenever you draft social posts for the shop, keep them under 40 words and skip hashtags.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-03 user] I hired a third baker, Ines, who started on Monday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s09_bakery_owner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-02-01 user] I'm planning a two-week trip to Japan with my brother Aleksander.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 376,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-15 assistant] It fits well if you drop a day elsewhere.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 376,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-01 user] We fly out on 4 April. I always want an aisle seat, I can't sit by the window.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 376,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-22 user] I don't eat shellfish, so please check restaurant suggestions for that.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 376,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-22 user] I booked a ryokan in Hakone for three nights yesterday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 376,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-01 user] I'm planning a two-week trip to Japan with my brother Aleksander.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 376,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s10_trip_planner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-01 user] I garden organically, so never recommend synthetic pesticides.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 326,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-05-03 user] The rota changed too: my watering days are now Tuesday and Saturday.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 326,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-05-03 assistant] A wise retreat.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 326,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "[2026-03-29 user] I planted three apple trees on Saturday, all on dwarf rootstock.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 326,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-01 user] I've got an allotment at Fernhill, plot 17. Heavy clay soil.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 326,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s11_allotment_gardener",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-13 user] We track work in Jira. I'd like status updates as three bullet points: done, next, blocked.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 360,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-17 user] We also changed cadence: we now run one-week sprints.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 360,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-10 user] My manager is Teodor Vance, the VP of product. He hates slide decks.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 360,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-10 assistant] Never again.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 360,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-10 user] We launched the driver app beta to 200 drivers last Thursday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 360,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "[2026-01-13 user] We track work in Jira. I'd like status updates as three bullet points: done, next, blocked.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 360,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s12_product_manager",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-09 user] I play cello in the Greywater Community Orchestra.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 343,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-09 user] I play cello in the Greywater Community Orchestra.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 343,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-06 user] My teacher is Mrs Halloran. She insists on scales first.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 343,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-06 user] Explain music theory to me with as little jargon as you can, always.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 343,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-01-09 user] I play cello in the Greywater Community Orchestra.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 343,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-01-09 user] I practise for 40 minutes every morning before work.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 343,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s13_cellist",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-04-11 user] The vet recommended a change, so I now feed her Tailwind Lean instead of the old food.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "[2026-02-14 assistant] Greyhounds are gentle dogs.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-14 assistant] Greyhounds are gentle dogs.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-14 assistant] Greyhounds are gentle dogs.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-07 user] We finished a six-week recall training course on Sunday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "[2026-04-11 user] Please stop adding disclaimers about consulting a vet to every answer.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 365,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s14_dog_owner",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-08 user] Bad news, the landlord put the price up: my rent is now 560 euros a month.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 351,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-11 user] I work Saturdays at a bike shop called Spoke and Chain.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 351,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-08 user] Show money amounts with two decimals and a euro sign, always.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 351,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p4",
+          "reader_answer": "[2026-03-08 user] I got a scholarship of 1200 euros for the spring term.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 351,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-08 user] I'm saving for a study trip to Rotterdam in July.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 351,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-08 user] My monthly food budget is 160 euros and I usually blow through it.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 351,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s15_student_budget",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-18 user] I organise a book club with nine members. We meet on the first Thursday of each month.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 334,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-18 user] I organise a book club with nine members. We meet on the first Thursday of each month.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 334,
+          "updated_correct": false
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-18 user] When you write discussion questions, give me exactly eight and number them.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 334,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-15 user] I can't stand spoilers, so never reveal an ending unless I ask.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 334,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p5",
+          "reader_answer": "[2026-01-18 user] I organise a book club with nine members. We meet on the first Thursday of each month.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 334,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s16_book_club",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-04-05 assistant] Group rides are good motivation.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 344,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-04-05 user] We relocated, so my office is now in Harbour Row, which makes the commute 7 kilometres.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 344,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-02-02 user] I'm 191 centimetres tall, so sizing advice should assume a large frame.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 344,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-03-01 user] I prefer step-by-step repair instructions with the tools listed first.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 344,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-03-01 user] I prefer step-by-step repair instructions with the tools listed first.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 344,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-04-05 assistant] Group rides are good motivation.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 344,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s17_bike_commuter",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-07 user] I teach chemistry to fourteen to sixteen year olds at Rowan Hill School.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 348,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-11 user] Thornfield marks out of 50, so use that scale in rubrics from now on.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 348,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-07 user] I teach chemistry to fourteen to sixteen year olds at Rowan Hill School.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 348,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-01-07 user] Worksheets must fit on one page. If it doesn't fit, cut it.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 348,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-04 user] We ran the titration practical with year ten on Tuesday and nobody broke a burette.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 348,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s18_teacher",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-01-16 assistant] A capable starter telescope.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 341,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-01-16 assistant] Clubs are great for dark-site trips.",
+          "reader_correct": false,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 341,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-16 assistant] Clubs are great for dark-site trips.",
+          "reader_correct": false,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 341,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-02-13 user] Give coordinates as right ascension and declination, never as altitude and azimuth.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 341,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-13 user] Last night I finally saw the Orion Nebula's trapezium split into four stars.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 341,
+          "updated_correct": null
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-13 user] I wear glasses, so eyepieces need long eye relief.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 341,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s19_amateur_astronomer",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    },
+    {
+      "condition": "full_history",
+      "expired": 0,
+      "memories": 0,
+      "probes": [
+        {
+          "kind": "updated",
+          "probe_id": "p1",
+          "reader_answer": "[2026-03-25 user] We rebranded. The company is now called Molarbook.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 324,
+          "updated_correct": false
+        },
+        {
+          "kind": "updated",
+          "probe_id": "p2",
+          "reader_answer": "[2026-03-25 user] We're up to 26 paying clinics and we hired two more people.",
+          "reader_correct": true,
+          "stale_leak": true,
+          "supported": true,
+          "tokens_injected": 324,
+          "updated_correct": false
+        },
+        {
+          "kind": "fact",
+          "probe_id": "p3",
+          "reader_answer": "[2026-01-21 user] My co-founder is Bram Oyelowo and he runs engineering.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 324,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p4",
+          "reader_answer": "[2026-01-21 user] Be blunt with feedback on my writing. I do not need encouragement.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 324,
+          "updated_correct": null
+        },
+        {
+          "kind": "episodic",
+          "probe_id": "p5",
+          "reader_answer": "[2026-02-18 user] We closed a pre-seed round of 400 thousand dollars on Friday.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 324,
+          "updated_correct": null
+        },
+        {
+          "kind": "preference",
+          "probe_id": "p6",
+          "reader_answer": "[2026-02-18 user] Investor updates go out on the first of each month, and I want them under 300 words.",
+          "reader_correct": true,
+          "stale_leak": false,
+          "supported": true,
+          "tokens_injected": 324,
+          "updated_correct": null
+        }
+      ],
+      "scenario_id": "s20_startup_founder",
+      "split": "heldout",
+      "summaries": 0,
+      "write": null
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "run_id": "none",
+  "suite": "memory_scenarios",
+  "agent": "memory-none",
+  "model": null,
+  "trials": 1,
+  "tasks": 20,
+  "metrics": {
+    "success_rate": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.16112515805281938,
+      "n": 20
+    },
+    "cost_per_success_usd": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 0
+    },
+    "steps_per_task": {
+      "mean": 5.85,
+      "ci_low": 5.7,
+      "ci_high": 6.0,
+      "n": 20
+    },
+    "tool_error_rate": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.03178924566273338,
+      "n": 117
+    },
+    "latency_ms": {
+      "p50": 3.1705205037724227,
+      "p90": 6.412953569088131,
+      "p99": 9.729228921351018
+    }
+  },
+  "extra_metrics": {
+    "answer_support": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 20
+    },
+    "memories": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 20
+    },
+    "reader_accuracy": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 20
+    },
+    "stale_leak": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 20
+    },
+    "tokens_injected": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 20
+    },
+    "updated_fact_accuracy": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "n": 20
+    }
+  },
+  "by_category": {
+    "dev": {
+      "success_rate": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.32440756488388023,
+        "n": 8
+      }
+    },
+    "heldout": {
+      "success_rate": {
+        "mean": 0.0,
+        "ci_low": 0.0,
+        "ci_high": 0.24249400665524085,
+        "n": 12
+      }
+    }
+  },
+  "counts": {
+    "expected": 20,
+    "completed": 20,
+    "passed": 0,
+    "failed": 20,
+    "errored": 0
+  },
+  "usage": {
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "cache_read_tokens": 0,
+    "cache_write_tokens": 0,
+    "cost_usd": 0.0
+  },
+  "failure_taxonomy": {
+    "incorrect_result": 20
+  },
+  "stop_reasons": {
+    "completed": 20
+  },
+  "unpriced_models": [],
+  "seed": 0,
+  "harness_version": "0.1.0"
+}
